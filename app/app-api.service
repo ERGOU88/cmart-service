@@ -1,0 +1,10 @@
+[Unit]
+Description=app-api
+After=network.target
+
+[Service]
+User=nobody
+ExecStart=/data/app-api/app-api -c /data/app-api/config/app_prod.yaml
+
+[Install]
+WantedBy=multi-user.target

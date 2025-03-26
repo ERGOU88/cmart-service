@@ -1,0 +1,53 @@
+gormlog: true
+
+log:
+  logger_level: DEBUG #
+  logger_file: log
+  with_max_age: 7*24h #文件最大保存时间
+  with_rotation_count: 5 #设置文件清理前最多保存的个数。
+  with_rotation_time: 24h #日志切割时间间隔
+
+nft:
+  apiKey: "k2O3t044I0x4Y0M7X5x3C4v4G4O3P32p"
+  apiSecret: "v2Q3t0t4t004Z0z7F5b3b4F4M4P3k3UK"
+  domain: "https://apis.avata.bianjie.ai"
+  api:
+    url:
+      # 创建链账户
+      create_account: "/v2/account"
+      # 批量创建链账户
+      create_account_batch: "/v2/accounts"
+      # 查询链账户
+      query_account: "/v2/accounts"
+      # 查询链账户操作记录
+      query_account_history: "/v2/accounts/history"
+      # 上链交易结果查询
+      query_task: "/v2/tx/{task_id}"
+      # 创建 NFT 类别
+      create_nft_classes: "/v2/nft/classes"
+      # 查询 NFT 类别
+      query_nft_classes: "/v2/nft/classes"
+      # 查询 NFT 类别详情
+      query_nft_classes_detail: "/v2/nft/classes/{id}"
+      # 转让 NFT 类别
+      transfers_nft_classes: "/v2/nft/class-transfers/{class_id}/{owner}"
+      # 发行 NFT
+      create_nft: "/v2/nft/nfts/{class_id}"
+      # 转让 NFT
+      transfers_nft: "/v2/nft/nft-transfers/{class_id}/{owner}/{nft_id}"
+      # 编辑 NFT
+      edit_nft: "/v2/nft/nfts/{class_id}/{owner}/{nft_id}"
+      # 销毁 NFT
+      destroy_nft: "/v2/nft/nfts/{class_id}/{owner}/{nft_id}"
+      # 查询 NFT
+      query_nft: "/v2/nft/nfts"
+      # 查询 NFT 详情
+      query_nft_detail: "/v2/nft/nfts/{class_id}/{nft_id}"
+      # 查询 NFT 操作记录
+      query_nft_history: "/v2/nft/nfts/{class_id}/{nft_id}/history"
+      # 购买能量值/业务费
+      buy_orders: "/v2/orders"
+      # 查询能量值/业务费购买结果列表
+      query_orders: "/v2/orders"
+      # 查询能量值/业务费购买结果
+      query_orders_result: "/v2/orders/{order_id}"

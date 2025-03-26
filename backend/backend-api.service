@@ -1,0 +1,10 @@
+[Unit]
+Description=backend-api
+After=network.target
+
+[Service]
+User=nobody
+ExecStart=/data/backend-api/backend-api -c /data/backend-api/config/backend_prod.yaml
+
+[Install]
+WantedBy=multi-user.target

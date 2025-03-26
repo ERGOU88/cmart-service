@@ -1,0 +1,21 @@
+2023-03-13T10:18:26+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-03-13T10:18:26+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2023-03-13T10:18:26+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2023-03-13T10:18:53+07:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2023-03-13T10:18:54+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2023-03-13T10:18:54+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2023-03-13T12:22:19+07:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2023-03-13T12:22:20+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"account":"iaa1948et3uf6sp26whcavhges3gyk3xfd2tx6xujr","name":"二次元发行","operation_id":"11"}}
+2023-03-13T12:22:20+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-03-13T12:24:47+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-03-13T12:24:48+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2023-03-13T12:24:48+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: 2"}}
+2023-03-13T12:24:56+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-03-13T12:24:56+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2023-03-13T12:24:56+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"BAD_REQUEST","code_space":"NFT","message":"the Address does not belong to Avata, Invalid address: iaa1948et3uf6sp26whcavhges3gyk3xfd2tx6xujr"}}
+2023-03-13T12:25:52+07:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2023-03-13T12:25:53+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"task_id":"2","operation_id":"2"}}
+2023-03-13T12:25:53+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-03-13T12:26:24+07:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2023-03-13T12:26:24+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"offset":0,"limit":10,"total_count":1,"classes":[{"id":"avataqes2d0oxjsddtlakupngea4uhkf","name":"二次元","symbol":"","nft_count":0,"uri":"","owner":"iaa1948et3uf6sp26whcavhges3gyk3xfd2tx6xujr","tx_hash":"74B692658AAA4FD53E4F63ECB3A5479E7EA81893CAD24CF58D8D02D25296AE5A","timestamp":"2023-03-13 05:25:29 +0000 UTC"}]}}
+2023-03-13T12:26:24+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}

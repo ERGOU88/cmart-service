@@ -1,0 +1,418 @@
+package errdef
+
+const (
+	SUCCESS        = 200
+	ERROR          = 500
+	INVALID_PARAMS = 400
+	UNAUTHORIZED   = 401
+
+	// 11001 - 12000 藏品相关错误码
+	COLLECTION_TAG_INFO_FAIL          = 11001
+	COLLECTION_TAG_NOT_EXISTS         = 11002
+	COLLECTION_SERIES_FAIL            = 11003
+	COLLECTION_SERIES_NOT_EXISTS      = 11004
+	COLLECTION_STOCK_INFO_FAIL        = 11005
+	COLLECTION_INVALID_SALETIME       = 11006
+	COLLECTION_ADD_FAIL               = 11007
+	COLLECTION_ADD_STOCK_FAIL         = 11008
+	COLLECTION_ALREADY_EXISTS         = 11009
+	COLLECTION_INVALID_3D_FILE        = 11010
+	COLLECTION_NOT_EXISTS             = 11011
+	COLLECTION_INFO_FAIL              = 11012
+	COLLECTION_HAS_CASTING            = 11013
+	COLLECTION_LIST_FAIL              = 11014
+	COLLECTION_UPDATE_STOCK_FAIL      = 11015
+	COLLECTION_CASTING_FAIL           = 11016
+	COLLECTION_ALREADY_CASTING        = 11017
+	COLLECTION_DETAIL_FAIL            = 11018
+	COLLECTION_NOT_OWNED              = 11019
+	COLLECTION_TRANSFER_RECORD_FAIL   = 11020
+	COLLECTION_CHANGE_OWNED_FAIL      = 11021
+	COLLECTION_CAN_NOT_TRANSFER       = 11022
+	COLLECTION_STOCK_NOT_ENOUGH       = 11023
+	COLLECTION_CANCEL_CAST_FAIL       = 11024
+	COLLECTION_GROUNDING_FAIL         = 11025
+	COLLECTION_GROUNDING_DURATION     = 11026
+	COLLECTION_NOT_CASTING            = 11027
+	COLLECTION_CASTING_RESULT         = 11028
+	COLLECTION_INVALID_APPOINTMENT_TM = 11029
+	COLLECTION_OTHER_CASTING          = 11030
+	COLLECTION_CASTING_ORDER_NUM      = 11031
+	COLLECTION_NOT_SOLD               = 11032
+	COLLECTION_INVALID_END_TM         = 11033
+	COLLECTION_SET_SPECIAL_FAIL       = 11034
+	COLLECTION_SOLD_OUT_STATUS_FAIL   = 11035
+	COLLECTION_OTHER_AIRDROP          = 11036
+	COLLECTION_AIRDROP_REPEAT         = 11037
+	COLLECTION_AIRDROP_EMPTY          = 11038
+	COLLECTION_COMBINED_AIRDROP_USER  = 11039
+	COLLECTION_COMBINED_AIRDROP_FAIL  = 11040
+	COLLECTION_SERIES_NOT_PUT_SHELF   = 11041
+	COLLECTION_NOT_PUT_SHELF          = 11042
+
+	// 12001 - 13000 配置相关错误码
+	CONFIG_ADD_BANNER_FAIL     = 12001
+	CONFIG_INVALID_END_TIME    = 12002
+	CONFIG_DEL_BANNER_FAIL     = 12003
+	CONFIG_COS_ACCESS_FAIL     = 12004
+	CONFIG_ADD_PACKAGE_FAIL    = 12005
+	CONFIG_UPDATE_PACKAGE_FAIL = 12006
+	CONFIG_DEL_PACKAGE_FAIL    = 12007
+	CONFIG_UPDATE_BANNER_FAIL  = 12008
+	CONFIG_SET_RATE_FAIL       = 12009
+	CONFIG_GET_RATE_FAIL       = 12010
+
+	// 13001 - 14000 用户相关错误码
+	USER_FORBID_FAIL          = 13001
+	USER_UNFORBID_FAIL        = 13002
+	USER_INFO_FAIL            = 13003
+	USER_INVALID_HASH         = 13004
+	USER_LIST_FAIL            = 13005
+	USER_CHANNEL_LIST_FAIL    = 13006
+	USER_CHANNEL_ADD_FAIL     = 13007
+	USER_MOBILE_FAIL          = 13008
+	USER_TYPE_NOT_MATCH       = 13009
+	USER_NOT_EXIST            = 13010
+	USER_RESET_DEAL_PASS_FAIL = 13011
+	USER_RESET_DEAL_SMS_LIMIT = 13012
+
+	// 14001 - 15000 后台用户相关错误码
+	ADMIN_ADD_FAIL           = 14001
+	ADMIN_HAS_EXISTS         = 14002
+	ADMIN_NOT_EXISTS         = 14003
+	ADMIN_PASSWORD_NOT_MATCH = 14004
+	ADMIN_UPDATE_FAIL        = 14005
+	ADMIN_STATUS_FORBID      = 14006
+	ADMIN_VERIFY_CODE_FAIL   = 14007
+	ADMIN_GET_CODE_FAIL      = 14008
+
+	// 15001 - 16000 通知相关错误码
+	NOTIFY_INVALID_SEND_TM    = 15001
+	NOTIFY_INVALID_CONTENT    = 15002
+	NOTIFY_INVALID_USER_IDS   = 15003
+	NOTIFY_USER_NOT_FOUND     = 15004
+	NOTIFY_PUSH_FAIL          = 15005
+	NOTIFY_MSG_NOT_EXISTS     = 15006
+	NOTIFY_CAN_NOT_CANCEL     = 15007
+	NOTIFY_CANCEL_FAIL        = 15008
+	NOTIFY_INVALID_START_TM   = 15009
+	NOTIFY_CAN_NOT_DEL        = 15010
+	NOTIFY_DEL_FAIL           = 15011
+	NOTIFY_INVALID_USER_COUNT = 15012
+
+	// 16001- 17000 订单相关错误
+	ORDER_LIST_FAIL          = 16001
+	ORDER_NOT_EXISTS         = 16002
+	ORDER_CAN_NOT_REVIEW     = 16003
+	ORDER_REQ_ALI_FAIL       = 16004
+	ORDER_REQ_WX_FAIL        = 16005
+	ORDER_UPDATE_STATUS_FAIL = 16006
+	ORDER_PRODUCT_FAIL       = 16007
+	ORDER_REVIEW_FAIL        = 16008
+	ORDER_INFO_FAIL          = 16009
+	ORDER_WX_NOT_PAY         = 16010
+	ORDER_ALI_NOT_PAY        = 16011
+	ORDER_WATER_LIST_FAIL    = 16012
+	ORDER_REQ_EPAY_FAIL      = 16013
+	ORDER_EPAY_NOT_PAY       = 16014
+	ORDER_SANDE_FAIL         = 16015
+	ORDER_SANDE_NOT_PAY      = 16016
+	ORDER_YOP_FAIL           = 16017
+	ORDER_YOP_NOT_PAY        = 16018
+
+	//17001 - 18000 日志相关错误
+	SYSTEM_LOG_EMPTY = 17001
+	SYSTEM_LOG_FAIL  = 17002
+
+	// 18001 - 19000 抽签相关错误
+	DRAW_ADD_ACTIVITY_FAIL   = 18001
+	DRAW_ACTIVITY_NOT_EXISTS = 18002
+	DRAW_GET_RESULT_FAIL     = 18003
+
+	// 19001 - 20000 转赠券/电子券 相关错误
+	COUPON_TRANSFER_ADD_FAIL   = 19001
+	COUPON_ELECTRONIC_ADD_FAIL = 19002
+	COUPON_BATCH_LIST_FAIL     = 19003
+	COUPON_LIST_FAIL           = 19004
+	COUPON_BATCH_INFO_FAIL     = 19005
+	COUPON_INFO_FAIL           = 19006
+	COUPON_OTHER_AIRDROP       = 19007
+	COUPON_HAS_BUILDING        = 19008
+	COUPON_STOCK_NOT_ENOUGH    = 19009
+	COUPON_STOCK_INFO_FAIL     = 19010
+	COUPON_SET_STATUS_FAIL     = 19011
+	COUPON_IS_INVALIDITY       = 19012
+
+	// 20001 - 21000 福利资讯相关错误
+	INFORMATION_ADD_FAIL    = 20001
+	INFORMATION_UPDATE_FAIL = 20002
+	INFORMATION_LIST_FAIL   = 20003
+
+	WITHDRAWAL_FAIL         = 30001
+	WITHDRAWAL_GET_FAIL     = 30002
+	WITHDRAWAL_HAS_REVIEWED = 30003
+	WITHDRAWAL_REVIEW_FAIL  = 30004
+
+	// 代理相关错误 40001-50000
+	PROXY_INFO_FAIL                  = 40001
+	PROXY_NOT_FOUND                  = 40002
+	PROXY_STATUS_FORBID              = 40003
+	PROXY_ADD_FAIL                   = 40004
+	PROXY_ADD_BALANCE_FAIL           = 40005
+	PROXY_LOGIN_FAIL                 = 40006
+	PROXY_PROFIT_FAIL                = 40007
+	PROXY_WITHDRAWAL_FAIL            = 40008
+	PROXY_BALANCE_NOT_ENOUGH         = 40009
+	PROXY_ADD_WITHDRAWAL_RECORD_FAIL = 40010
+	PROXY_HAS_FORBID                 = 40011
+	PROXY_OLD_PWD_NOT_MATCH          = 40012
+	PROXY_NEW_PWD_NOT_CHANGE         = 40013
+	PROXY_CHANGE_PWD_FAIL            = 40014
+	PROXY_USER_LIST_FAIL             = 40015
+	PROXY_INVALID_AMOUNT             = 40016
+	PROXY_LIST_FAIL                  = 40017
+	PROXY_NO_PERMISSION              = 40018
+	PROXY_RATE_ALREADY_SET           = 40019
+	PROXY_SET_RATE_FAIL              = 40020
+	PROXY_RATE_NOT_ENOUGH            = 40021
+	PROXY_ALREADY_EXISTS             = 40022
+
+	// 短信验证码相关错误 50001-60000
+	SMS_CODE_INTERVAL_ERROR    = 50001
+	SMS_CODE_INTERVAL_SHORT    = 50002
+	SMS_CODE_INVALID_SEND_TYPE = 50003
+	SMS_CODE_SEND_FAIL         = 50004
+	SMS_INVALID_CODE           = 50005
+	SMS_CODE_NOT_SEND          = 50006
+	SMS_CODE_NOT_MATCH         = 50007
+	SMS_CODE_PHONENUM_IN_BLACK = 50008
+
+	// 合成相关错误 60001-70000
+	SYNTHESIS_CAN_NOT_EDIT = 60001
+
+	// 寄售 相关错误吗 70001-80000
+	SALE_EXIST_COLLECTION_ERROR               = 70001
+	SALE_COUNT_EXCEED_LIMIT                   = 70002
+	SALE_COLLECTION_Limit_PRICE               = 70003
+	SALE_COLLECTION_Limit_LOWEST_PRICE_LOWER5 = 70004
+	SALE_NOT_ON_SALE                          = 70005
+	//锁单相关
+	SALE_LOCK_ORDER_EXIST     = 70101
+	SALE_LOCK_ORDER_NOT_EXIST = 70102
+	//分区相关
+	PARTITION_NAME_EXIST = 70201
+	PARTITION_NOT_EXIST  = 70202
+
+	//盲盒相关错误码
+	BLINDBOX_NOT_EXIST            = 80001
+	BLINDBOX_IN_CASTING           = 80002
+	BLINDBOX_TRANSFER_RECORD_FAIL = 80003
+	BLINDBOX_STOCK_NOT_ENOUGH     = 80004
+	BLINDBOX_CASTING_REPEAT       = 80005
+	BLINDBOX_OTHER_CASTING        = 80006
+	BLINDBOX_CREATOR_NOTEXIST     = 80007
+	//盲盒寄售相关
+	SALE_EXIST_BLIND_ERROR = 81001
+)
+
+var MsgFlags = map[int]string{
+	SALE_COUNT_EXCEED_LIMIT:     "卖单的数量>实际库存",
+	SALE_EXIST_COLLECTION_ERROR: "寄售藏品已经添加，不需要重复添加",
+	SUCCESS:                     "ok",
+	ERROR:                       "fail",
+	INVALID_PARAMS:              "请求参数错误",
+	UNAUTHORIZED:                "请重新登录",
+
+	CONFIG_ADD_BANNER_FAIL:     "添加banner失败",
+	CONFIG_INVALID_END_TIME:    "上架时间必须大于下架时间，下架时间必须大于当前时间（且上架时长需>=30分钟）",
+	CONFIG_DEL_BANNER_FAIL:     "删除banner失败",
+	CONFIG_COS_ACCESS_FAIL:     "获取cos通行证失败",
+	CONFIG_ADD_PACKAGE_FAIL:    "添加新包失败",
+	CONFIG_UPDATE_PACKAGE_FAIL: "更新包信息失败",
+	CONFIG_DEL_PACKAGE_FAIL:    "删除包信息失败",
+	CONFIG_UPDATE_BANNER_FAIL:  "banner更新失败",
+	CONFIG_SET_RATE_FAIL:       "设置全民代理分润比例失败",
+	CONFIG_GET_RATE_FAIL:       "获取全民代理分润比例失败",
+
+	USER_FORBID_FAIL:          "用户封禁失败",
+	USER_UNFORBID_FAIL:        "用户解封失败",
+	USER_INFO_FAIL:            "获取用户信息失败",
+	USER_INVALID_HASH:         "无效的哈希地址",
+	USER_LIST_FAIL:            "用户列表获取失败",
+	USER_CHANNEL_LIST_FAIL:    "获取渠道列表失败",
+	USER_CHANNEL_ADD_FAIL:     "渠道添加失败",
+	USER_MOBILE_FAIL:          "无效的手机号～ 请使用官方手机号",
+	USER_TYPE_NOT_MATCH:       "用户类型不符",
+	USER_NOT_EXIST:            "用户不存在",
+	USER_RESET_DEAL_PASS_FAIL: "重置交易密码失败",
+	USER_RESET_DEAL_SMS_LIMIT: "重置短信限制失败",
+
+	ADMIN_ADD_FAIL:           "管理员添加失败",
+	ADMIN_HAS_EXISTS:         "管理员已存在",
+	ADMIN_NOT_EXISTS:         "管理员不存在",
+	ADMIN_PASSWORD_NOT_MATCH: "帐号/密码不正确",
+	ADMIN_UPDATE_FAIL:        "管理员更新失败",
+	ADMIN_STATUS_FORBID:      "该账号已封禁",
+	ADMIN_VERIFY_CODE_FAIL:   "验证码错误",
+	ADMIN_GET_CODE_FAIL:      "获取验证码失败",
+
+	NOTIFY_INVALID_SEND_TM:    "无效的发送时间，发送时间必须大于当前时间",
+	NOTIFY_INVALID_CONTENT:    "推送内容含有违规文字",
+	NOTIFY_INVALID_USER_IDS:   "无效的用户id列表",
+	NOTIFY_USER_NOT_FOUND:     "用户未查找到",
+	NOTIFY_PUSH_FAIL:          "系统消息推送失败",
+	NOTIFY_MSG_NOT_EXISTS:     "系统通知不存在",
+	NOTIFY_CAN_NOT_CANCEL:     "该通知无法撤回",
+	NOTIFY_CANCEL_FAIL:        "系统通知撤回失败",
+	NOTIFY_INVALID_START_TM:   "最大可设置当前时间 + 7天",
+	NOTIFY_CAN_NOT_DEL:        "无法删除！请先撤回该通知",
+	NOTIFY_DEL_FAIL:           "删除失败",
+	NOTIFY_INVALID_USER_COUNT: "指定用户 支持同时发送300人,请确认人数是否超过阈值",
+
+	COLLECTION_TAG_INFO_FAIL:          "获取藏品标签信息失败",
+	COLLECTION_TAG_NOT_EXISTS:         "藏品标签不存在",
+	COLLECTION_SERIES_FAIL:            "获取藏品系列失败",
+	COLLECTION_SERIES_NOT_EXISTS:      "藏品系列不存在",
+	COLLECTION_STOCK_INFO_FAIL:        "库存信息错误～",
+	COLLECTION_INVALID_SALETIME:       "无效的发售时间",
+	COLLECTION_ADD_FAIL:               "添加失败",
+	COLLECTION_ADD_STOCK_FAIL:         "添加库存失败",
+	COLLECTION_ALREADY_EXISTS:         "藏品已存在",
+	COLLECTION_INVALID_3D_FILE:        "无效的3D文件",
+	COLLECTION_NOT_EXISTS:             "藏品不存在",
+	COLLECTION_INFO_FAIL:              "获取藏品信息失败",
+	COLLECTION_HAS_CASTING:            "藏品已铸造",
+	COLLECTION_LIST_FAIL:              "获取藏品列表失败",
+	COLLECTION_UPDATE_STOCK_FAIL:      "更新库存信息失败",
+	COLLECTION_CASTING_FAIL:           "藏品铸造失败",
+	COLLECTION_ALREADY_CASTING:        "藏品已铸造",
+	COLLECTION_DETAIL_FAIL:            "获取藏品详情失败",
+	COLLECTION_NOT_OWNED:              "未拥有该藏品",
+	COLLECTION_TRANSFER_RECORD_FAIL:   "转赠/空投失败",
+	COLLECTION_CHANGE_OWNED_FAIL:      "更改藏品所有者失败",
+	COLLECTION_CAN_NOT_TRANSFER:       "藏品暂不可转赠",
+	COLLECTION_STOCK_NOT_ENOUGH:       "藏品库存不足",
+	COLLECTION_CANCEL_CAST_FAIL:       "取消铸造",
+	COLLECTION_GROUNDING_FAIL:         "藏品上架失败",
+	COLLECTION_GROUNDING_DURATION:     "铸造藏品24小时后 方可上架",
+	COLLECTION_NOT_CASTING:            "藏品未铸造 不可上架",
+	COLLECTION_CASTING_RESULT:         "正在铸造中 请稍后重试",
+	COLLECTION_INVALID_APPOINTMENT_TM: "无效的预约时间",
+	COLLECTION_OTHER_CASTING:          "已有其他管理员操作铸造",
+	COLLECTION_CASTING_ORDER_NUM:      "获取藏品编号列表失败",
+	COLLECTION_NOT_SOLD:               "藏品未发售 不可设置售罄",
+	COLLECTION_INVALID_END_TM:         "预约结束时间 不能小于 开始预约时间",
+	COLLECTION_SOLD_OUT_STATUS_FAIL:   "必须是已售罄的藏品才可修改",
+	COLLECTION_SET_SPECIAL_FAIL:       "设置特殊售卖失败",
+	COLLECTION_OTHER_AIRDROP:          "已有其他管理员批量空投",
+	COLLECTION_AIRDROP_REPEAT:         "藏品已重复空投",
+	COLLECTION_AIRDROP_EMPTY:          "空投列表为空",
+	COLLECTION_COMBINED_AIRDROP_USER:  "获取可空投的用户失败",
+	COLLECTION_COMBINED_AIRDROP_FAIL:  "组合空投失败",
+	COLLECTION_SERIES_NOT_PUT_SHELF:   "藏品主题未上架",
+	COLLECTION_NOT_PUT_SHELF:          "藏品未上架",
+
+	ORDER_LIST_FAIL:          "获取订单列表失败",
+	ORDER_NOT_EXISTS:         "订单不存在",
+	ORDER_CAN_NOT_REVIEW:     "订单不可复核",
+	ORDER_REQ_ALI_FAIL:       "请求支付宝失败",
+	ORDER_REQ_WX_FAIL:        "请求微信失败",
+	ORDER_UPDATE_STATUS_FAIL: "更新订单状态失败",
+	ORDER_PRODUCT_FAIL:       "获取订单商品失败",
+	ORDER_REVIEW_FAIL:        "订单复核失败",
+	ORDER_INFO_FAIL:          "获取订单信息失败",
+	ORDER_WX_NOT_PAY:         "已在微信查询,订单未支付",
+	ORDER_ALI_NOT_PAY:        "已在支付宝查询,订单未支付",
+	ORDER_WATER_LIST_FAIL:    "获取流水列表失败",
+	ORDER_REQ_EPAY_FAIL:      "请求易联失败",
+	ORDER_EPAY_NOT_PAY:       "已在易联查询,订单未支付",
+	ORDER_SANDE_FAIL:         "请求杉德失败",
+	ORDER_SANDE_NOT_PAY:      "已在杉德查询,订单未支付",
+
+	SYSTEM_LOG_EMPTY: "系统日志不存在",
+	SYSTEM_LOG_FAIL:  "获取操作日志失败",
+
+	DRAW_ADD_ACTIVITY_FAIL:   "添加抽签活动失败",
+	DRAW_ACTIVITY_NOT_EXISTS: "活动不存在",
+	DRAW_GET_RESULT_FAIL:     "获取中签结果失败",
+
+	COUPON_TRANSFER_ADD_FAIL:   "添加转赠券失败",
+	COUPON_ELECTRONIC_ADD_FAIL: "添加电子券失败",
+	COUPON_BATCH_LIST_FAIL:     "获取券批次列表失败",
+	COUPON_LIST_FAIL:           "获取券列表失败",
+	COUPON_BATCH_INFO_FAIL:     "获取券批次信息失败",
+	COUPON_INFO_FAIL:           "获取券信息失败",
+	COUPON_OTHER_AIRDROP:       "已有其他管理员批量空投券",
+	COUPON_HAS_BUILDING:        "券正在异步生成中,请在生成完成后进行操作",
+	COUPON_STOCK_NOT_ENOUGH:    "卡券库存不足",
+	COUPON_STOCK_INFO_FAIL:     "获取卡券库存失败",
+	COUPON_SET_STATUS_FAIL:     "设置卡券失效失败",
+	COUPON_IS_INVALIDITY:       "该批次卡券已被设为失效",
+
+	INFORMATION_ADD_FAIL:    "添加福利资讯失败",
+	INFORMATION_UPDATE_FAIL: "更新福利资讯失败",
+	INFORMATION_LIST_FAIL:   "获取福利资讯列表失败",
+
+	WITHDRAWAL_FAIL:         "提现审核失败",
+	WITHDRAWAL_GET_FAIL:     "提现记录获取失败",
+	WITHDRAWAL_HAS_REVIEWED: "当前提现已审核",
+	WITHDRAWAL_REVIEW_FAIL:  "提现审核失败",
+
+	PROXY_INFO_FAIL:                  "代理信息获取失败",
+	PROXY_NOT_FOUND:                  "代理不存在",
+	PROXY_STATUS_FORBID:              "代理账户已封禁",
+	PROXY_ADD_FAIL:                   "代理添加失败",
+	PROXY_ADD_BALANCE_FAIL:           "添加代理余额失败",
+	PROXY_LOGIN_FAIL:                 "登陆失败～账号/密码错误",
+	PROXY_PROFIT_FAIL:                "代理收益数据获取失败",
+	PROXY_WITHDRAWAL_FAIL:            "银行提现失败",
+	PROXY_BALANCE_NOT_ENOUGH:         "余额不足",
+	PROXY_ADD_WITHDRAWAL_RECORD_FAIL: "添加提现记录失败",
+	PROXY_HAS_FORBID:                 "代理已被封禁",
+	PROXY_OLD_PWD_NOT_MATCH:          "原密码不正确",
+	PROXY_NEW_PWD_NOT_CHANGE:         "新密码不能与原密码相同",
+	PROXY_CHANGE_PWD_FAIL:            "更改密码失败",
+	PROXY_USER_LIST_FAIL:             "获取用户明细失败",
+	PROXY_INVALID_AMOUNT:             "提现金额不能少于100元",
+	PROXY_LIST_FAIL:                  "获取代理列表失败",
+	PROXY_NO_PERMISSION:              "没有权限～只有总代可设置",
+	PROXY_RATE_ALREADY_SET:           "代理点位已设置",
+	PROXY_SET_RATE_FAIL:              "设置代理点位失败",
+	PROXY_RATE_NOT_ENOUGH:            "剩余点位不足分配",
+	PROXY_ALREADY_EXISTS:             "代理已存在",
+
+	SMS_CODE_INTERVAL_ERROR:    "一天内该手机获取验证码次数超限",
+	SMS_CODE_INTERVAL_SHORT:    "获取短信验证间隔时间过短(间隔60秒)",
+	SMS_CODE_INVALID_SEND_TYPE: "无效的短信类型",
+	SMS_CODE_SEND_FAIL:         "短信验证码发送失败",
+	SMS_INVALID_CODE:           "无效的短信验证码",
+	SMS_CODE_NOT_SEND:          "该手机未获取验证码",
+	SMS_CODE_NOT_MATCH:         "短信验证码不正确",
+	SMS_CODE_PHONENUM_IN_BLACK: "当前手机号退订了该类短信",
+
+	SYNTHESIS_CAN_NOT_EDIT:                    "活动已开启/已结束～ 不能再次更改活动数据",
+	SALE_COLLECTION_Limit_PRICE:               "寄售价格不能高于限价",
+	SALE_COLLECTION_Limit_LOWEST_PRICE_LOWER5: "最低限价不能低于5元",
+	SALE_NOT_ON_SALE:                          "藏品未添加寄售",
+	SALE_LOCK_ORDER_EXIST:                     "已有进行中的锁单任务",
+	SALE_LOCK_ORDER_NOT_EXIST:                 "锁单任务不存在",
+	PARTITION_NAME_EXIST:                      "分区名称重复",
+	PARTITION_NOT_EXIST:                       "分区不存在",
+	BLINDBOX_NOT_EXIST:                        "盲盒不存在",
+	BLINDBOX_IN_CASTING:                       "盲盒铸造中,不允许修改参数",
+	BLINDBOX_TRANSFER_RECORD_FAIL:             "盲盒转赠/空投失败",
+	SALE_EXIST_BLIND_ERROR:                    "盲盒寄售不能重复添加",
+	BLINDBOX_STOCK_NOT_ENOUGH:                 "盲盒库存不足",
+	BLINDBOX_CASTING_REPEAT:                   "不允许重复铸造",
+	BLINDBOX_OTHER_CASTING:                    "其他管理员铸造中",
+	BLINDBOX_CREATOR_NOTEXIST:                 "默认创作者不存在",
+}
+
+func GetMsg(code int) string {
+	msg, ok := MsgFlags[code]
+	if ok {
+		return msg
+	}
+
+	return MsgFlags[ERROR]
+}

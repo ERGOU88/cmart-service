@@ -1,0 +1,71 @@
+2023-04-04T15:25:20+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:25:21+07:00[36m [INFO] [0m{"status":"501 Not Implemented","statusCode":501,"data":{"account":"","name":"","operation_id":""}}
+2023-04-04T15:25:21+07:00[31m [ERRO] [0m{"err":null,"status":"501 Not Implemented","statusCode":501,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:26:49+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:26:49+07:00[36m [INFO] [0m{"status":"501 Not Implemented","statusCode":501,"data":{"account":"","name":"","operation_id":""}}
+2023-04-04T15:26:49+07:00[31m [ERRO] [0m{"err":null,"status":"501 Not Implemented","statusCode":501,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:28:11+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai k2O3t044I0x4Y0M7X5x3C4v4G4O3P32p
+2023-04-04T15:28:11+07:00[36m [INFO] [0m{"status":"501 Not Implemented","statusCode":501,"data":{"account":"","name":"","operation_id":""}}
+2023-04-04T15:28:11+07:00[31m [ERRO] [0m{"err":null,"status":"501 Not Implemented","statusCode":501,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:30:35+07:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2023-04-04T15:30:36+07:00[36m [INFO] [0m{"status":"501 Not Implemented","statusCode":501,"data":{"task_id":"","operation_id":""}}
+2023-04-04T15:30:36+07:00[31m [ERRO] [0m{"err":null,"status":"501 Not Implemented","statusCode":501,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:30:36+07:00[36m [INFO] [0m{"status":"501 Not Implemented","statusCode":501,"data":{"offset":0,"limit":0,"total_count":0,"classes":null}}
+2023-04-04T15:30:36+07:00[31m [ERRO] [0m{"err":null,"status":"501 Not Implemented","statusCode":501,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:31:04+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:31:04+07:00[36m [INFO] [0m{"status":"501 Not Implemented","statusCode":501,"data":{"task_id":"","operation_id":""}}
+2023-04-04T15:31:04+07:00[31m [ERRO] [0m{"err":null,"status":"501 Not Implemented","statusCode":501,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:31:05+07:00[36m [INFO] [0m{"status":"501 Not Implemented","statusCode":501,"data":{"offset":0,"limit":0,"total_count":0,"classes":null}}
+2023-04-04T15:31:05+07:00[31m [ERRO] [0m{"err":null,"status":"501 Not Implemented","statusCode":501,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:49:56+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:49:57+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2023-04-04T15:49:57+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"BAD_REQUEST","code_space":"NFT","message":"symbol is a required field"}}
+2023-04-04T15:49:57+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"offset":0,"limit":10,"total_count":0,"classes":[]}}
+2023-04-04T15:49:57+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:52:10+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:52:11+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"offset":0,"limit":10,"total_count":0,"classes":[]}}
+2023-04-04T15:52:11+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:55:28+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:55:29+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"offset":0,"limit":10,"total_count":0,"classes":[]}}
+2023-04-04T15:55:29+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:56:07+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:56:07+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"offset":0,"limit":10,"total_count":0,"classes":[]}}
+2023-04-04T15:56:07+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T15:56:41+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:56:41+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2023-04-04T15:56:41+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"BAD_REQUEST","code_space":"NFT","message":"symbol is a required field"}}
+2023-04-04T15:56:55+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:56:56+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2023-04-04T15:56:56+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"BAD_REQUEST","code_space":"NFT","message":"symbol is a required field"}}
+2023-04-04T15:57:07+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:57:07+07:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2023-04-04T15:57:07+07:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"BAD_REQUEST","code_space":"NFT","message":"symbol is a required field"}}
+2023-04-04T15:58:26+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T15:58:26+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"task_id":"","operation_id":""}}
+2023-04-04T15:58:26+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:08:46+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T16:08:46+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"offset":0,"limit":10,"total_count":0,"classes":[{"id":"0x26A33A566B990160506a17f36DB2Df6740ACf967","name":"二次元","symbol":"animeta","nft_count":0,"uri":"","owner":"0xB88B15d07Ca923eCA5cDfCaC9F24BFAAAdA0A7Ab","tx_hash":"0xaa1b95286a105b8c471887aeb0d86835ad49a245db2770b81857eb15b6c6a8d2","timestamp":"2023-04-04 08:58:16 +0000 UTC"}]}}
+2023-04-04T16:08:46+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:19:29+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T16:19:30+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"task_id":"","operation_id":""}}
+2023-04-04T16:19:30+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:21:07+07:00[36m [INFO] [0m{"status":"404 Not Found","statusCode":404,"data":{"type":"","tx_hash":"","status":0,"class_id":"","nft_id":"","message":"","block_height":0,"timestamp":"","tag":{"key1":"","key2":"","key3":0}}}
+2023-04-04T16:21:07+07:00[31m [ERRO] [0m{"err":null,"status":"404 Not Found","statusCode":404,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:22:50+07:00[36m [INFO] [0m{"status":"404 Not Found","statusCode":404,"data":{"type":"","tx_hash":"","status":0,"class_id":"","nft_id":"","message":"","block_height":0,"timestamp":"","tag":{"key1":"","key2":"","key3":0}}}
+2023-04-04T16:22:50+07:00[31m [ERRO] [0m{"err":null,"status":"404 Not Found","statusCode":404,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:23:06+07:00[36m [INFO] [0m{"status":"404 Not Found","statusCode":404,"data":{"type":"","tx_hash":"","status":0,"class_id":"","nft_id":"","message":"","block_height":0,"timestamp":"","tag":{"key1":"","key2":"","key3":0}}}
+2023-04-04T16:23:06+07:00[31m [ERRO] [0m{"err":null,"status":"404 Not Found","statusCode":404,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:23:17+07:00[36m [INFO] [0m{"status":"404 Not Found","statusCode":404,"data":{"type":"","tx_hash":"","status":0,"class_id":"","nft_id":"","message":"","block_height":0,"timestamp":"","tag":{"key1":"","key2":"","key3":0}}}
+2023-04-04T16:23:17+07:00[31m [ERRO] [0m{"err":null,"status":"404 Not Found","statusCode":404,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:23:34+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0xef3cd979684615e475ed82bfbfed2df59689af2a3efea41a1d5a9744d841dd7e","status":1,"class_id":"","nft_id":"","message":"","block_height":9014067,"timestamp":"2023-04-04 09:19:09 +0000 UTC","tag":{"key1":"","key2":"","key3":0}}}
+2023-04-04T16:23:34+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:41:14+07:00[31m [ERRO] [0mjson: cannot unmarshal number into Go struct field Nft.data.nft.id of type string
+2023-04-04T16:41:14+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0xef3cd979684615e475ed82bfbfed2df59689af2a3efea41a1d5a9744d841dd7e","status":1,"class_id":"","nft_id":"","message":"","block_height":9014067,"timestamp":"2023-04-04 09:19:09 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0x26A33A566B990160506a17f36DB2Df6740ACf967","id":""}}}
+2023-04-04T16:41:14+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:44:27+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0xef3cd979684615e475ed82bfbfed2df59689af2a3efea41a1d5a9744d841dd7e","status":1,"class_id":"","nft_id":"","message":"","block_height":9014067,"timestamp":"2023-04-04 09:19:09 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0x26A33A566B990160506a17f36DB2Df6740ACf967","id":1}}}
+2023-04-04T16:44:27+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:59:21+07:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2023-04-04T16:59:22+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"task_id":"","operation_id":""}}
+2023-04-04T16:59:22+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-04T16:59:42+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0x2bfe06a7e34bae342c57442581e1655a7040ca58e31160c9f772fc3788dc5960","status":1,"class_id":"","nft_id":"","message":"","block_height":9015099,"timestamp":"2023-04-04 09:59:00 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0x26A33A566B990160506a17f36DB2Df6740ACf967","id":1}}}
+2023-04-04T16:59:42+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}

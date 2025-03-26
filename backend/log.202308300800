@@ -1,0 +1,112 @@
+2023-08-30T21:14:20+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mGot topic{persistent://pulsar-25zwoe5bao3a/animeta/box-topic} partitioned metadata response: &{Partitions:2}
+2023-08-30T21:14:20+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mGot topic{persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic} partitioned metadata response: &{Partitions:4}
+2023-08-30T21:14:20+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1} on http broker. &{BrokerURL:pulsar://120.53.200.189:10004 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:20+08:00[37m [DEBU] [consumerID:1] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10004 PhysicalAddr:pulsar://120.53.200.189:10004}
+2023-08-30T21:14:20+08:00[37m [DEBU] [consumerID:1] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1] [0mThe partition consumer schema is nil
+2023-08-30T21:14:20+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10004] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:20+08:00[36m [INFO] [remote_addr:pulsar://120.53.200.189:10004] [0mConnecting to broker
+2023-08-30T21:14:20+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0} on http broker. &{BrokerURL:pulsar://120.53.200.189:10004 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:20+08:00[37m [DEBU] [consumerID:2] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10004 PhysicalAddr:pulsar://120.53.200.189:10004}
+2023-08-30T21:14:20+08:00[37m [DEBU] [consumerID:2] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0] [0mThe partition consumer schema is nil
+2023-08-30T21:14:20+08:00[37m [DEBU] [0mFound connection in pool key=120.53.200.189:1000445 0 logical_addr=pulsar://120.53.200.189:10004 physical_addr=pulsar://120.53.200.189:10004
+2023-08-30T21:14:20+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10004] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:21+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3} on http broker. &{BrokerURL:pulsar://120.53.200.189:10004 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:3] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10004 PhysicalAddr:pulsar://120.53.200.189:10004}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:3] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3] [0mThe partition consumer schema is nil
+2023-08-30T21:14:21+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10004] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:21+08:00[36m [INFO] [remote_addr:pulsar://120.53.200.189:10004] [0mConnecting to broker
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mTCP connection established
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 203
+2023-08-30T21:14:21+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2} on http broker. &{BrokerURL:pulsar://120.53.200.189:10002 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10002 PhysicalAddr:pulsar://120.53.200.189:10002}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2] [0mThe partition consumer schema is nil
+2023-08-30T21:14:21+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10002] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:21+08:00[36m [INFO] [remote_addr:pulsar://120.53.200.189:10002] [0mConnecting to broker
+2023-08-30T21:14:21+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1} on http broker. &{BrokerURL:pulsar://120.53.200.189:10005 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:4] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10005 PhysicalAddr:pulsar://120.53.200.189:10005}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:4] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1] [0mThe partition consumer schema is nil
+2023-08-30T21:14:21+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10005] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:21+08:00[36m [INFO] [remote_addr:pulsar://120.53.200.189:10005] [0mConnecting to broker
+2023-08-30T21:14:21+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-0} on http broker. &{BrokerURL:pulsar://120.53.200.189:10001 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:1] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-0] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10001 PhysicalAddr:pulsar://120.53.200.189:10001}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:1] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-0] [0mThe partition consumer schema is nil
+2023-08-30T21:14:21+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10001] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:21+08:00[36m [INFO] [remote_addr:pulsar://120.53.200.189:10001] [0mConnecting to broker
+2023-08-30T21:14:21+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mGot topic{persistent://pulsar-25zwoe5bao3a/animeta/cancel-topic} partitioned metadata response: &{Partitions:2}
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mTCP connection established
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 203
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mTCP connection established
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mWrite data: 203
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mGot MaxMessageSize from handshake response:5242880
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mConnection is ready
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mConnection run starting with request capacity=10 queued=0
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 108
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 108
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mTCP connection established
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mWrite data: 203
+2023-08-30T21:14:21+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/cancel-topic-partition-1} on http broker. &{BrokerURL:pulsar://120.53.200.189:10003 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:1] [name:iuydy] [subscription:cancel-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/cancel-topic-partition-1] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10003 PhysicalAddr:pulsar://120.53.200.189:10003}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:1] [name:iuydy] [subscription:cancel-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/cancel-topic-partition-1] [0mThe partition consumer schema is nil
+2023-08-30T21:14:21+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10003] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:21+08:00[36m [INFO] [remote_addr:pulsar://120.53.200.189:10003] [0mConnecting to broker
+2023-08-30T21:14:21+08:00[37m [DEBU] [serviceURL:http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080] [0mSuccessfully looked up topic{persistent://pulsar-25zwoe5bao3a/animeta/cancel-topic-partition-0} on http broker. &{BrokerURL:pulsar://120.53.200.189:10005 BrokerURLTLS: HTTPURL: HTTPURLTLS:}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:iuydy] [subscription:cancel-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/cancel-topic-partition-0] [0mLookup result: &{LogicalAddr:pulsar://120.53.200.189:10005 PhysicalAddr:pulsar://120.53.200.189:10005}
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:iuydy] [subscription:cancel-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/cancel-topic-partition-0] [0mThe partition consumer schema is nil
+2023-08-30T21:14:21+08:00[37m [DEBU] [remote_addr:pulsar://120.53.200.189:10005] [0mWait until connection is ready state=Initializing
+2023-08-30T21:14:21+08:00[36m [INFO] [remote_addr:pulsar://120.53.200.189:10005] [0mConnecting to broker
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mGot MaxMessageSize from handshake response:5242880
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mConnection is ready
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mConnection run starting with request capacity=10 queued=0
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 120
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mGot MaxMessageSize from handshake response:5242880
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mConnection is ready
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mConnection run starting with request capacity=10 queued=0
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mWrite data: 120
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mGot command! type:SUCCESS success:<request_id:2 >  with payload size: 0 maxMsgSize: 5242880
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mGot command! type:SUCCESS success:<request_id:1 >  with payload size: 0 maxMsgSize: 5242880
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mGot MaxMessageSize from handshake response:5242880
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mConnection is ready
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mConnection run starting with request capacity=10 queued=0
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mWrite data: 120
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mReceived command: type:SUCCESS success:<request_id:2 >  -- payload: <nil>
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:2] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0] [0mConnected consumer
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mReceived command: type:SUCCESS success:<request_id:1 >  -- payload: <nil>
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:2] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0] [0mCreated consumer
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0] [0mget into runEventsLoop
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0] [0mdispatcher received connection event
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-0] [0mdispatcher requesting initial permits=1000
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:1] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1] [0mConnected consumer
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:1] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1] [0mCreated consumer
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:1] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1] [0mget into runEventsLoop
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 17
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:1] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1] [0mdispatcher received connection event
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:1] [name:jwzdy] [subscription:box-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/box-topic-partition-1] [0mdispatcher requesting initial permits=1000
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51273] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 17
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51283] [remote_addr:pulsar://120.53.200.189:10005] [0mTCP connection established
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51283] [remote_addr:pulsar://120.53.200.189:10005] [0mWrite data: 203
+2023-08-30T21:14:21+08:00[36m [INFO] [local_addr:192.168.1.118:51282] [remote_addr:pulsar://120.53.200.189:10003] [0mTCP connection established
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51282] [remote_addr:pulsar://120.53.200.189:10003] [0mWrite data: 203
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mGot command! type:SUCCESS success:<request_id:1 >  with payload size: 0 maxMsgSize: 5242880
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mReceived command: type:SUCCESS success:<request_id:1 >  -- payload: <nil>
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:3] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3] [0mConnected consumer
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:3] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3] [0mCreated consumer
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:3] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3] [0mget into runEventsLoop
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:3] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3] [0mdispatcher received connection event
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:3] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-3] [0mdispatcher requesting initial permits=1000
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51274] [remote_addr:pulsar://120.53.200.189:10004] [0mWrite data: 17
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mGot command! type:SUCCESS success:<request_id:2 >  with payload size: 0 maxMsgSize: 5242880
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mReceived command: type:SUCCESS success:<request_id:2 >  -- payload: <nil>
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:2] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2] [0mConnected consumer
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:2] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2] [0mCreated consumer
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2] [0mget into runEventsLoop
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2] [0mdispatcher received connection event
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:2] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-2] [0mdispatcher requesting initial permits=1000
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51275] [remote_addr:pulsar://120.53.200.189:10002] [0mWrite data: 17
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mGot command! type:SUCCESS success:<request_id:3 >  with payload size: 0 maxMsgSize: 5242880
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mReceived command: type:SUCCESS success:<request_id:3 >  -- payload: <nil>
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:4] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1] [0mConnected consumer
+2023-08-30T21:14:21+08:00[36m [INFO] [consumerID:4] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1] [0mCreated consumer
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:4] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1] [0mget into runEventsLoop
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:4] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1] [0mdispatcher received connection event
+2023-08-30T21:14:21+08:00[37m [DEBU] [consumerID:4] [name:jveih] [subscription:lockorder-topic] [topic:persistent://pulsar-25zwoe5bao3a/animeta/lockorder-topic-partition-1] [0mdispatcher requesting initial permits=1000
+2023-08-30T21:14:21+08:00[37m [DEBU] [local_addr:192.168.1.118:51276] [remote_addr:pulsar://120.53.200.189:10005] [0mWrite data: 17

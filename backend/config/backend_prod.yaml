@@ -1,0 +1,106 @@
+publicAddr: :40010
+pprofAddr: :40020
+mode: prod
+mysql:
+  main:
+    master: root:C6Iewah39PqnWUOu@tcp(172.21.0.16:3306)/animeta?charset=utf8mb4
+    slave:
+      - root:C6Iewah39PqnWUOu@tcp(172.21.0.16:3306)/animeta?charset=utf8mb4
+    maxIdle: 128
+    maxActive: 128
+    logPath: /data/backend/log/db_animeta_%s.log
+redis:
+  main:
+    master:
+      ip: 172.21.0.8
+      port: 6379
+
+    slave:
+      - ip: 172.21.0.8
+        port: 6379
+
+    dboption:
+      - dbid: 0
+        name:
+        maxIdle: 128
+        maxActive: 128
+redisPassword: tnsEQOJNaygZj14z
+nsqAddr: 127.0.0.1:4150
+fileAddr: http://192.168.50.148:13002/upload/
+amqpDsn: amqp://admin:admin@127.0.0.1:5672
+# 腾讯im SDKAppID
+tencentImAppId: 1400576334
+# 腾讯im 密钥
+tencentImSecret: 080789c06a28b355e1ec94b97ad61edc4eb887275e68fa0046f5659cead396e7
+# 腾讯im 管理员
+tencentImIdentifier: bluetrans
+# 区块链请求地址
+blockChainHost: http://chain-app-api.jinghua.art
+# 区块链发行[Animeta]hash
+blockChainDevUserHash: 0xB88B15d07Ca923eCA5cDfCaC9F24BFAAAdA0A7Ab
+# 区块链类别id
+blockChainClassId: 0x26A33A566B990160506a17f36DB2Df6740ACf967
+# 区块链发行[京华数藏]secret
+#blockChainDevSecret: ug7hkwvero3x7g2r
+# 区块链系统用户[首都博物馆馆藏]hash
+#blockChainSysUserHash: 0x68a46f6e770e7c3d1f029df91c1b4c77dcb348b1
+# 区块链系统用户[首都博物馆馆藏]secret
+#blockChainSysSecret: 78fxjc0nqdywnhdo
+# 消息队列
+pulsarServiceUrl: http://pulsar-78mdak442oda.sap-dz7c99bh.tdmq.ap-bj.qcloud.tencenttdmq.com:8080
+pulsarAuthentication: eyJrZXlJZCI6InB1bHNhci03OG1kYWs0NDJvZGEiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwdWxzYXItNzhtZGFrNDQyb2RhX2FuaW1ldGEifQ.FUnG6eQClOaTV2o0OaksYQ4qpss826bTZhTdvXT2T8g
+pulsarPushTopic: persistent://pulsar-78mdak442oda/animeta/push-topic
+pulsarPushTopicName: push-topic
+pulsarOrderTopic: persistent://pulsar-78mdak442oda/animeta/nft-order-topic
+pulsarOrderTopicName: nft-order-topic
+pulsarApplePayTopic: persistent://pulsar-78mdak442oda/animeta/apple-topic
+pulsarApplePayTopicName: apple-topic
+#锁单队列
+pulsarOrderLockTopic: pulsar-78mdak442oda/animeta/lockorder-topic
+pulsarOrderLockTopicName: lockorder-topic
+#锁单释放队列
+pulsarOrderLockReleaseTopic: pulsar-78mdak442oda/animeta/cancel-topic
+pulsarOrderLockReleaseTopicName: cancel-topic
+#盲盒铸造
+PulsarBlindBoxTopic: pulsar-78mdak442oda/animeta/box-topic
+PulsarBlindBoxTopicName: box-topic
+# ldap
+ldapHost: adfs.bluetrans.cn
+ldapPort: 5389
+# 是否能请求区块链 true can
+canReqBlockChain: true
+# 链配置地址
+avataConfPath: /data/backend/config/config_prod.yaml
+# 杉德支付
+sandePay:
+  # todo
+  mid: 6888806120900
+  # 账户侧 杉德公钥
+  publicKey: /data/app/config/public_pro.pem
+  # 商户私钥
+  privateKey: /data/app/config/private_pro.pem
+  frontNotifyUrl: https://app-api.animeta.cn/api/v1/wallet/sande/notify
+  notifyUrl: https://app-api.animeta.cn/api/v1/wallet/sande/notify
+  payNotifyUrl: https://app-api.animeta.cn/api/v1/pay/sand/notify
+  payFrontUrl: https://h5.animeta.cn/subPackages/home/payResult
+  # 受理侧 杉德公钥
+  payPublicKey: /data/app/config/pay_public_pro.pem
+  isProd: true
+
+yopPay:
+  mid: 10089403467
+  appId: app_10089403467
+  privateKey: /data/app/config/yop_rsa_private_key.pem
+  publicKey: /data/app/config/yop_rsa_public_key.pem
+  walletNotifyUrl: https://app-api.animeta.cn/api/v1/wallet/yop/notify
+  walletReturnUrl: https://h5.animeta.cn/subPackages/home/payResult
+  payNotifyUrl: https://app-api.animeta.cn/api/v1/pay/yop/pay/notify
+  payFrontUrl: https://h5.animeta.cn/subPackages/home/payResultBySD?id=%s
+  cSNotifyUrl: https://app-api.animeta.cn/api/v1/pay/yop/cs/notify
+## 日志等级 0 debug 1 info 2 warn 3 error
+log:
+  path: /data/backend/log/backend_server_%s.log
+  level: 0
+  showColor: true
+
+debug: false

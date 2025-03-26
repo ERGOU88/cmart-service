@@ -1,0 +1,69 @@
+publicAddr: :30019
+pprofAddr: :30012
+mode: prod
+mysql:
+  main:
+    master: pre_onsea:mzrn60UPVS3vtEDY@tcp(10.10.4.3:3306)/pre-onsea?charset=utf8mb4
+    slave:
+      - pre_onsea:mzrn60UPVS3vtEDY@tcp(10.10.4.3:3306)/pre-onsea?charset=utf8mb4
+    maxIdle: 200
+    maxActive: 200
+    logPath: /data/logs/okart-backend-api/db/db_okart_%s.log
+redis:
+  main:
+    master:
+      ip: 10.10.4.30
+      port: 6379
+
+    slave:
+      - ip: 10.10.4.30
+        port: 6379
+
+    dboption:
+      - dbid: 0
+        name:
+        maxIdle: 200
+        maxActive: 1000
+redisPassword:
+nsqAddr: 127.0.0.1:4150
+fileAddr: http://192.168.50.148:13002/upload/
+amqpDsn: amqp://admin:admin@127.0.0.1:5672
+# 腾讯im SDKAppID
+tencentImAppId: 1400576334
+# 腾讯im 密钥
+tencentImSecret: 080789c06a28b355e1ec94b97ad61edc4eb887275e68fa0046f5659cead396e7
+# 腾讯im 管理员
+tencentImIdentifier: bluetrans
+# 区块链请求地址
+blockChainHost: https://chain-gateway.onsea.art
+# 区块链appId
+blockChainAppId: Jp8OTFKeqBa5
+# 区块链appKey
+blockChainAppKey: JUQlbNVKjn8LE7Sp
+# 区块链发行[海上博物]hash
+blockChainDevUserHash: SHU8e5852c580a7575189de0e4f3e4d9a573c70b52124d7e64be550414cdf135838
+# 区块链发行[海上博物]secret
+blockChainDevSecret: Wezgitw94hvltZEv
+# 区块链系统用户[上海博物馆馆藏]hash
+blockChainSysUserHash: SHU15bdd9c9416f5479404f5a8200437c2bee8bf26a72efb232d9c69b55939875ca
+# 区块链系统用户[上海博物馆馆藏]secret
+blockChainSysSecret: 4oxsozCi6M2e_NKD
+# 消息队列
+pulsarServiceUrl: http://pulsar-bg8pqv2w27zn.tdmq-pulsar.ap-sh.qcloud.tencenttdmq.com:5039
+pulsarAuthentication: eyJrZXlJZCI6InB1bHNhci1iZzhwcXYydzI3em4iLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwdWxzYXItYmc4cHF2MncyN3puX29rYXJ0LWFwcC1hcGkifQ.zdDcx-okWs5v776vzaq7DmFkbCUBcOJZCPIrUTM6Jh0
+pulsarCastingTopic: persistent://pulsar-bg8pqv2w27zn/okart-app-api/casting-topic
+pulsarCastingTopicName: casting-topic
+pulsarPushTopic: persistent://pulsar-bg8pqv2w27zn/okart-app-api/push-topic
+pulsarPushTopicName: push-topic
+# ldap
+ldapHost: adfs.bluetrans.cn
+ldapPort: 5389
+# 是否能请求区块链 true can
+canReqBlockChain: false
+## 日志等级 0 debug 1 info 2 warn 3 error
+log:
+  path: /data/logs/okart-backend-api/backend_server_%s.log
+  level: 0
+  showColor: false
+
+debug: false

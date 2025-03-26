@@ -1,0 +1,97 @@
+publicAddr: :40010
+pprofAddr: :40020
+mode: local
+mysql:
+  main:
+    master: nft:XKpRZfRiMGFtajHw@tcp(82.157.239.63:3306)/nft?charset=utf8mb4
+    slave:
+      - nft:XKpRZfRiMGFtajHw@tcp(82.157.239.63:3306)/nft?charset=utf8mb4
+    maxIdle: 128
+    maxActive: 128
+    logPath: ./log/db_cmart_%s.log
+redis:
+  main:
+    master:
+      ip: 82.157.239.63
+      port: 6379
+
+    slave:
+      - ip: 82.157.239.63
+        port: 6379
+
+    dboption:
+      - dbid: 0
+        name:
+        maxIdle: 128
+        maxActive: 128
+redisPassword: adminpwd
+nsqAddr: 127.0.0.1:4150
+fileAddr: http://192.168.50.148:13002/upload/
+amqpDsn: amqp://admin:admin@127.0.0.1:5672
+# 腾讯im SDKAppID
+tencentImAppId: 1400576334
+# 腾讯im 密钥
+tencentImSecret: 080789c06a28b355e1ec94b97ad61edc4eb887275e68fa0046f5659cead396e7
+# 腾讯im 管理员
+tencentImIdentifier: bluetrans
+# 区块链请求地址
+#blockChainHost: http://chain-gateway-qa.bluetrans.cn:8081
+blockChainHost: http://chain-h5-qa.jinghua.art
+# 区块链appId
+blockChainAppId: Jp8OTFKeqBa5
+# 区块链appKey
+blockChainAppKey: JUQlbNVKjn8LE7Sp
+# 区块链发行[Animeta]hash
+blockChainDevUserHash: 0x700ce21fE5E8cC05Ac793B53fC44A5b11a3F9Fe2
+# 区块链发行 类别id
+blockChainClassId: 0xe8a4371f382B0e5d6E03f6B7442eFEcf7Dc5F700
+# 区块链发行[京华数藏]secret
+blockChainDevSecret: trsv8ieh9v6s6kr2
+# 区块链系统用户[首都博物馆馆藏]hash
+blockChainSysUserHash: 0x7e11eeda08753ff409c132e94dec97202f8ce66c
+# 区块链系统用户[首都博物馆馆藏]secret
+blockChainSysSecret: mtky5gc1jmujxaxt
+# ldap
+ldapHost: 10.1.3.9
+ldapPort: 389
+# 消息队列
+pulsarServiceUrl: http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080
+pulsarAuthentication: eyJrZXlJZCI6InB1bHNhci0yNXp3b2U1YmFvM2EiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwdWxzYXItMjV6d29lNWJhbzNhX2FuaW1ldGEifQ.d4vCw6-hFjGqStKp9cn6BWYrgxgqnOmHElE0xY_QqBw
+pulsarPushTopic: persistent://pulsar-25zwoe5bao3a/animeta/push-topic
+pulsarPushTopicName: push-topic
+pulsarOrderTopic: persistent://pulsar-25zwoe5bao3a/animeta/nft-order-topic
+pulsarOrderTopicName: nft-order-topic
+pulsarApplePayTopic: persistent://pulsar-25zwoe5bao3a/animeta/apple-topic
+pulsarApplePayTopicName: apple-topic
+#锁单队列
+pulsarOrderLockTopic: pulsar-25zwoe5bao3a/animeta/lockorder-topic
+pulsarOrderLockTopicName: lockorder-topic
+#锁单释放队列
+pulsarOrderLockReleaseTopic: pulsar-25zwoe5bao3a/animeta/cancel-topic
+pulsarOrderLockReleaseTopicName: cancel-topic
+#盲盒铸造
+PulsarBlindBoxTopic: pulsar-25zwoe5bao3a/animeta/box-topic
+PulsarBlindBoxTopicName: box-topic
+# 是否能请求区块链 true can
+canReqBlockChain: true
+# 链配置地址
+avataConfPath: /Users/admin/go/cmart-service/server/backend/config/config.yaml
+# 杉德支付
+sandePay:
+  mid: 68888TS120900
+  publicKey: /data/app/config/public.pem
+  privateKey: /data/app/config/private.pem
+  frontNotifyUrl: https://h5-qa.animeta.cn/subPackages/home/payResult
+  notifyUrl: https://app-api-qa.animeta.cn/api/v1/wallet/sande/notify
+  payNotifyUrl: https://app-api-qa.animeta.cn/api/v1/pay/sand/notify
+  payFrontUrl: https://h5-qa.animeta.cn/subPackages/home/payResultBySD?id=%s
+  payPublicKey: /data/app/config/pay_public.pem
+  isProd: false
+## 日志等级 0 debug 1 info 2 warn 3 error
+log:
+  path: ./log/backend_server_%s.log
+  #path: ./log/backend_server_%s.log
+  level: 0
+  showColor: true
+
+debug: true

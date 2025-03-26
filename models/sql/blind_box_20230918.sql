@@ -1,0 +1,1 @@
+ALTER TABLE nft.nft_blind ADD open_time int(11) DEFAULT 0 NOT NULL COMMENT '开启时间';

@@ -1,0 +1,106 @@
+publicAddr: :30001
+pprofAddr: :30002
+mode: prod
+mysql:
+  main:
+    master: pre_onsea:mzrn60UPVS3vtEDY@tcp(10.10.4.3:3306)/pre-onsea?charset=utf8mb4
+    slave:
+      - pre_onsea:mzrn60UPVS3vtEDY@tcp(10.10.4.3:3306)/pre-onsea?charset=utf8mb4
+    maxIdle: 200
+    maxActive: 200
+    logPath: /data/logs/okart-app-api/db/db_okart_%s.log
+redis:
+  main:
+    master:
+      ip: 10.10.4.30
+      port: 6379
+
+    slave:
+      - ip: 10.10.4.30
+        port: 6379
+
+    dboption:
+      - dbid: 0
+        name:
+        maxIdle: 200
+        maxActive: 1000
+redisPassword:
+amqpDsn: amqp://admin:admin@127.0.0.1:5672
+staticDomain: https://h5.onsea.art
+## 微信支付 回调地址
+wechatNotifyUrl: https://app-api.onsea.art/api/v1/pay/wechat/notify
+## 微信退款回调地址
+wechatRefundNotify:
+## 支付宝 回调地址
+alipayNotifyUrl: https://app-api.onsea.art/api/v1/pay/alipay/notify
+## 支付宝 wap支付 退出支付返回的地址
+alipayQuitUrl: https://h5.onsea.art/subPackages/user/orderList
+## 支付宝 支付成功后 跳转地址
+alipayReturnUrl: https://h5.onsea.art/subPackages/user/orderDetails?id=%s&pay_type=1
+# 苹果
+appleLinkPath: /data/service/okart-app-api/config/apple-app-site-association
+# 微信证书
+certFilePath: /data/service/okart-app-api/config/apiclient_cert.pem
+keyFilePath: /data/service/okart-app-api/config/apiclient_key.pem
+pkcs12FilePath: /data/service/okart-app-api/config/apiclient_cert.p12
+# 分享地址
+shareUrl: https://h5.onsea.art/subPackages/home/subjectDetails?id=
+# 主题系列分享地址
+seriesShareUrl: https://h5.onsea.art/subPackages/home/subjectDetails?id=
+# 藏品分享地址
+collectionShareUrl: https://h5.onsea.art/subPackages/model/goodsDetails?id=
+# h5区块链查询地址
+blockchainQueryUrl: https://h5.onsea.art/subPackages/user/blockchain
+# h5馆藏详情
+museumDetailUrl: https://h5.onsea.art/subPackages/model/showGoodsDetails?id=%s&uid=%s
+# 好友助力地址
+assistanceUrl: https://h5.onsea.art/subPackages/activity/assist?id=
+# h5首页
+homePageUrl: https://h5.onsea.art
+# 客服二维码地址
+#customerServiceUrl: https://nft-1253904687.cos.ap-shanghai.myqcloud.com/customer_service.jpg
+customerServiceUrl: https://cos.onsea.art/images/qq_group.png
+# 腾讯im SDKAppID
+tencentImAppId: 1400576334
+# 腾讯im 密钥
+tencentImSecret: 080789c06a28b355e1ec94b97ad61edc4eb887275e68fa0046f5659cead396e7
+# 腾讯im 管理员
+tencentImIdentifier: bluetrans
+# 区块链请求地址
+blockChainHost: https://chain-gateway.onsea.art
+# 区块链appId
+blockChainAppId: Jp8OTFKeqBa5
+# 区块链appKey
+blockChainAppKey: JUQlbNVKjn8LE7Sp
+# 区块链发行[海上博物]hash
+blockChainDevUserHash: SHU8e5852c580a7575189de0e4f3e4d9a573c70b52124d7e64be550414cdf135838
+# 区块链发行[海上博物]secret
+blockChainDevSecret: Wezgitw94hvltZEv
+# 区块链系统用户[上海博物馆馆藏]hash
+blockChainSysUserHash: SHU15bdd9c9416f5479404f5a8200437c2bee8bf26a72efb232d9c69b55939875ca
+# 区块链系统用户[上海博物馆馆藏]secret
+blockChainSysSecret: 4oxsozCi6M2e_NKD
+# 消息队列
+pulsarServiceUrl: http://pulsar-bg8pqv2w27zn.tdmq-pulsar.ap-sh.qcloud.tencenttdmq.com:5039
+pulsarAuthentication: eyJrZXlJZCI6InB1bHNhci1iZzhwcXYydzI3em4iLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwdWxzYXItYmc4cHF2MncyN3puX29rYXJ0LWFwcC1hcGkifQ.zdDcx-okWs5v776vzaq7DmFkbCUBcOJZCPIrUTM6Jh0
+pulsarPushTopic: persistent://pulsar-bg8pqv2w27zn/okart-app-api/push-topic
+pulsarPushTopicName: push-topic
+pulsarOrderTopic: persistent://pulsar-bg8pqv2w27zn/okart-app-api/nft-order-topic
+pulsarOrderTopicName: nft-order-topic
+pulsarApplePayTopic: persistent://pulsar-bg8pqv2w27zn/okart-app-api/apple-topic
+pulsarApplePayTopicName: apple-topic
+# 藏品开售前多久发送推送（秒）
+appointmentPushDuration: 400
+# 赠送藏品礼物限制时长(秒) 90天
+giftDurationLimit: 7776000
+# 是否能请求区块链 true can
+canReqBlockChain: false
+# 是否苹果审核
+isAppleReview: false
+## 日志等级 0 debug 1 info 2 warn 3 error
+log:
+  path: /data/logs/okart-app-api/app_server_%s.log
+  level: 1
+  showColor: false
+
+debug: false

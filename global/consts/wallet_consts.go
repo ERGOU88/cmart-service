@@ -1,0 +1,23 @@
+package consts
+
+const (
+	ACCOUNT_OPEN = "ACCOUNT_OPEN"
+	ACCOUNT_PAGE = "ACCOUNT_PAGE"
+)
+
+const (
+	SANDE_WALLET = "sande"
+	YOP_WALLET   = "yop"
+	HUIFU_WALLET = "huifu"
+
+	SANDE_REGISTER_ACCOUNT = "ONE_STOP_REGISTER_ACCOUNT"
+	SANDE_SIGN_PROTOCOL    = "SIGN_PROTOCOL"
+)
+
+// 钱包类型
+const (
+	WALLET_Lock  = 1000 //后台锁单
+	WALLET_SANDE = 1001
+	WALLET_YOP   = 1002
+	WALLET_HF    = 1003 //汇付
+)

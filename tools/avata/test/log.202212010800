@@ -1,0 +1,58 @@
+2022-12-01T11:47:21+08:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"account":"iaa1tm5k0yldhfe0v86gslwqml9nj0sf5vdhgp7t7k","name":"多多数藏发行","operation_id":"1"}}
+2022-12-01T11:47:21+08:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2022-12-01T11:53:55+08:00[36m [INFO] [0m
+2022-12-01T11:53:55+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:53:55+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T11:54:31+08:00[36m [INFO] [0m
+2022-12-01T11:54:32+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:54:32+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T11:54:47+08:00[36m [INFO] [0m
+2022-12-01T11:54:48+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:54:48+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T11:55:19+08:00[36m [INFO] [0m
+2022-12-01T11:55:19+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:55:19+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T11:56:34+08:00[36m [INFO] [0m
+2022-12-01T11:56:35+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:56:35+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T11:57:14+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T11:57:14+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:57:14+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T11:57:36+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T11:57:36+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:57:36+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T11:57:41+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T11:57:42+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T11:57:42+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T13:45:51+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T13:45:51+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"task_id":"","operation_id":""}}
+2022-12-01T13:45:51+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"NFT","message":"duplicate request,operation_id: safd23gvddaV9ewedcx42316"}}
+2022-12-01T13:46:00+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2022-12-01T13:46:00+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2022-12-01T13:47:14+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T13:47:15+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2022-12-01T13:47:15+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2022-12-01T13:47:53+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T13:47:53+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2022-12-01T13:47:53+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2022-12-01T13:49:27+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T13:49:27+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2022-12-01T13:49:27+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2022-12-01T13:49:36+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T13:49:38+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2022-12-01T13:49:38+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2022-12-01T13:50:22+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T13:50:22+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2022-12-01T13:50:22+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2022-12-01T13:50:43+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2022-12-01T13:50:44+08:00[36m [INFO] [0m{"status":"400 Bad Request","statusCode":400,"data":{"account":"","name":"","operation_id":""}}
+2022-12-01T13:50:44+08:00[31m [ERRO] [0m{"err":null,"status":"400 Bad Request","statusCode":400,"error":{"code":"DUPLICATE_REQUEST","code_space":"ACCOUNT","message":"duplicate request,operation_id: 1"}}
+2022-12-01T13:51:09+08:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2022-12-01T13:51:09+08:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"account":"iaa1r2858jdg2ftln6mwhjd63ck0ynuh7uyeghzth4","name":"多多数藏发行","operation_id":"1"}}
+2022-12-01T13:51:09+08:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2022-12-01T13:54:03+08:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2022-12-01T13:54:03+08:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"task_id":"2","operation_id":"2"}}
+2022-12-01T13:54:03+08:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2022-12-01T13:54:40+08:00[36m [INFO] [0mhttps://apis.avata.bianjie.ai
+2022-12-01T13:54:40+08:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"offset":0,"limit":10,"total_count":1,"classes":[{"id":"avatazu3vrqjhn5tqkov2hlnbebxlrsp","name":"多多数藏","symbol":"","nft_count":0,"uri":"","owner":"iaa1r2858jdg2ftln6mwhjd63ck0ynuh7uyeghzth4","tx_hash":"341EAF04B69301951952288C57460742DA07CEF37DEC51B24702138DF41606F0","timestamp":"2022-12-01 05:53:33 +0000 UTC"}]}}
+2022-12-01T13:54:40+08:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}

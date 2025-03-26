@@ -1,0 +1,20 @@
+2023-04-05T10:33:44+07:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai v2i3c05490d3j0z4T202L4A216k7M4M8
+2023-04-05T10:33:45+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"account":"0x700ce21fE5E8cC05Ac793B53fC44A5b11a3F9Fe2","name":"","operation_id":""}}
+2023-04-05T10:33:45+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:36:29+07:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2023-04-05T10:36:30+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"task_id":"","operation_id":""}}
+2023-04-05T10:36:30+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:37:02+07:00[36m [INFO] [0m{"status":"404 Not Found","statusCode":404,"data":{"type":"","tx_hash":"","status":0,"class_id":"","nft_id":"","message":"","block_height":0,"timestamp":"","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"","id":0}}}
+2023-04-05T10:37:02+07:00[31m [ERRO] [0m{"err":null,"status":"404 Not Found","statusCode":404,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:37:15+07:00[36m [INFO] [0m{"status":"404 Not Found","statusCode":404,"data":{"type":"","tx_hash":"","status":0,"class_id":"","nft_id":"","message":"","block_height":0,"timestamp":"","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"","id":0}}}
+2023-04-05T10:37:15+07:00[31m [ERRO] [0m{"err":null,"status":"404 Not Found","statusCode":404,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:37:33+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0xf0ef89d2685b059c8dd73f1d2c863c26513b09727287ef8281caea9af81cef09","status":1,"class_id":"","nft_id":"","message":"","block_height":16556345,"timestamp":"2023-04-05 03:36:20 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0xe8a4371f382B0e5d6E03f6B7442eFEcf7Dc5F700","id":0}}}
+2023-04-05T10:37:33+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:39:02+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0xf0ef89d2685b059c8dd73f1d2c863c26513b09727287ef8281caea9af81cef09","status":1,"class_id":"","nft_id":"","message":"","block_height":16556345,"timestamp":"2023-04-05 03:36:20 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0xe8a4371f382B0e5d6E03f6B7442eFEcf7Dc5F700","id":0}}}
+2023-04-05T10:39:02+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:39:23+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0x2bfe06a7e34bae342c57442581e1655a7040ca58e31160c9f772fc3788dc5960","status":1,"class_id":"","nft_id":"","message":"","block_height":9015099,"timestamp":"2023-04-04 09:59:00 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0x26A33A566B990160506a17f36DB2Df6740ACf967","id":1}}}
+2023-04-05T10:39:23+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:39:34+07:00[36m [INFO] [0m{"status":"404 Not Found","statusCode":404,"data":{"type":"","tx_hash":"","status":0,"class_id":"","nft_id":"","message":"","block_height":0,"timestamp":"","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"","id":0}}}
+2023-04-05T10:39:34+07:00[31m [ERRO] [0m{"err":null,"status":"404 Not Found","statusCode":404,"error":{"code":"","code_space":"","message":""}}
+2023-04-05T10:39:43+07:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0x2bfe06a7e34bae342c57442581e1655a7040ca58e31160c9f772fc3788dc5960","status":1,"class_id":"","nft_id":"","message":"","block_height":9015099,"timestamp":"2023-04-04 09:59:00 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0x26A33A566B990160506a17f36DB2Df6740ACf967","id":1}}}
+2023-04-05T10:39:43+07:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}

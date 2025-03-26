@@ -1,0 +1,189 @@
+publicAddr: :40001
+pprofAddr: :40002
+mode: dev
+mysql:
+  main:
+    master: nft:XKpRZfRiMGFtajHw@tcp(82.157.239.63:3306)/nft?charset=utf8mb4
+    slave:
+      - nft:XKpRZfRiMGFtajHw@tcp(82.157.239.63:3306)/nft?charset=utf8mb4
+    maxIdle: 128
+    maxActive: 128
+    logPath: ./log/db_cmart_%s.log
+redis:
+  main:
+    master:
+      ip: 82.157.239.63
+      port: 6379
+
+    slave:
+      - ip: 82.157.239.63
+        port: 6379
+
+    dboption:
+      - dbid: 0
+        name:
+        maxIdle: 128
+        maxActive: 128
+redisPassword: adminpwd
+amqpDsn: amqp://admin:admin@127.0.0.1:5672
+staticDomain: http://h5-qa.jinghua.art/static
+payLianLian:
+  oidPartner: 201408071000001539
+  publicKey: ./config/merchant_rsa_public_key.pem
+  privateKey: ./config/merchant_rsa_private_key.pem
+  notifyurl: https://test-api.xxx.vip/v1/lianlian_notify
+  debug: on
+  isProd: false
+## 微信支付 回调地址
+wechatNotifyUrl: http://app-api-frp-qa.jinghua.art:5850/api/v1/pay/wechat/notify
+## 微信退款回调地址
+wechatRefundNotify:
+## 支付宝 回调地址
+alipayNotifyUrl: http://app-api-frp-qa.jinghua.art:5850/api/v1/pay/alipay/notify
+## 支付宝 wap支付 退出支付返回的地址
+alipayQuitUrl: http://h5-qa.jinghua.art/subPackages/home/payResult?result=fail&id=%s
+## 支付宝 支付成功后 跳转地址
+alipayReturnUrl: http://h5-qa.jinghua.art/subPackages/home/payResult?result=success&id=%s
+# 易联 回调地址
+epayNotifyUrl: http://app-api-frp-qa.jinghua.art:5850/api/v1/pay/epay/notify
+# 易联 支付成功后 跳转地址
+epayReturnUrl: http://h5-qa.jinghua.art
+# 苹果
+appleLinkPath: /data/service/cm-app-api/config/apple-app-site-association
+# 微信证书
+certFilePath: /data/cm-service/config/apiclient_cert.pem
+keyFilePath: /data/cm-service/config/apiclient_key.pem
+pkcs12FilePath: /data/cm-service/config/apiclient_cert.p12
+# 分享地址
+shareUrl: http://h5-qa.jinghua.art/subPackages/model/goodsDetails?id=
+# 主题系列分享地址
+seriesShareUrl: http://h5-qa.jinghua.art/subPackages/home/subjectDetails?id=
+# 藏品详情
+collectionDetail: http://h5-qa.jinghua.art/subPackages/model/goodsDetails?id=
+# 藏品分享地址
+collectionShareUrl: https://h5-qa.jinghua.art/subPackages/model/goodsDetails?id=
+# h5区块链查询地址
+blockchainQueryUrl: https://h5-qa.jinghua.art/subPackages/user/blockchain?hash=
+# h5馆藏/他人 藏品详情
+museumDetailUrl: https://h5-qa.jinghua.art/subPackages/model/showGoodsDetails?id=%s&uid=%s
+# 好友助力地址
+assistanceUrl: https://h5-qa.jinghua.art/subPackages/activity/assist?id=
+# 转赠规则
+transferRuleUrl: https://h5-qa.jinghua.art/static/pages/rule.html
+# h5首页
+homePageUrl: https://h5-qa.jinghua.art
+# 3d模型
+modelUrl: https://h5-qa.jinghua.art/subPackages/model/model?data=
+# 收银台
+cashierUrl: https://h5-qa.jinghua.art/subPackages/home/payment
+# 客服二维码地址
+#customerServiceUrl: http://nft-1253904687.cos.ap-shanghai.myqcloud.com/customer_service.jpg
+customerServiceUrl: https://animeta-1317471393.cos.ap-beijing.myqcloud.com/images/qrcode.jpeg
+# 推广赚钱
+promotionUrl: https://h5-qa.jinghua.art/subPackages/popularize/detailed
+# 提现
+withdrawalUrl: https://h5-qa.jinghua.art/subPackages/popularize/withdraw
+# 添加银行卡
+addBankCard: https://h5-qa.jinghua.art/subPackages/popularize/addBankCard
+# 邀请记录
+invitationDetailUrl: https://h5-qa.jinghua.art/subPackages/popularize/chronicle
+# 藏品排行
+collectionRankingUrl: https://h5-qa.animeta.cn/subPackages/user/rankList
+# 资讯详情
+informationDetailUrl: https://h5-qa.animeta.cn/subPackages/singlePage/informationDetails?id=%d
+# 腾讯im SDKAppID
+tencentImAppId: 1400576334
+# 腾讯im 密钥
+tencentImSecret: 080789c06a28b355e1ec94b97ad61edc4eb887275e68fa0046f5659cead396e7
+# 腾讯im 管理员
+tencentImIdentifier: bluetrans
+# 区块链请求地址
+blockChainHost: http://chain-h5-qa.jinghua.art
+# 区块链appId
+#blockChainAppId: Jp8OTFKeqBa5
+# 区块链appKey
+#blockChainAppKey: JUQlbNVKjn8LE7Sp
+# 区块链发行[Animeta]hash
+blockChainDevUserHash: 0x700ce21fE5E8cC05Ac793B53fC44A5b11a3F9Fe2
+# 区块链发行 类别id
+blockChainClassId: 0xe8a4371f382B0e5d6E03f6B7442eFEcf7Dc5F700
+# 区块链发行[京华数藏]secret
+#blockChainDevSecret: trsv8ieh9v6s6kr2
+# 区块链系统用户[首都博物馆馆藏]hash
+#blockChainSysUserHash: 0x7e11eeda08753ff409c132e94dec97202f8ce66c
+# 区块链系统用户[首都博物馆馆藏]secret
+#blockChainSysSecret: mtky5gc1jmujxaxt
+# 消息队列
+pulsarServiceUrl: http://pulsar-25zwoe5bao3a.sap-32xu1ssq.tdmq.ap-bj.public.tencenttdmq.com:8080
+pulsarAuthentication: eyJrZXlJZCI6InB1bHNhci0yNXp3b2U1YmFvM2EiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJwdWxzYXItMjV6d29lNWJhbzNhX2FuaW1ldGEifQ.d4vCw6-hFjGqStKp9cn6BWYrgxgqnOmHElE0xY_QqBw
+pulsarPushTopic: persistent://pulsar-25zwoe5bao3a/animeta/push-topic
+pulsarPushTopicName: push-topic
+pulsarOrderTopic: persistent://pulsar-25zwoe5bao3a/animeta/nft-order-topic
+pulsarOrderTopicName: nft-order-topic
+pulsarApplePayTopic: persistent://pulsar-25zwoe5bao3a/animeta/apple-topic
+pulsarApplePayTopicName: apple-topic
+pulsarDisplaceTopic: persistent://pulsar-25zwoe5bao3a/animeta/displace-topic
+pulsarDisplaceTopicName: displace-topic
+pulsarBulkPurchaseTopic: persistent://pulsar-25zwoe5bao3a/animeta/bulk-topic
+pulsarBulkPurchaseTopicName: bulk-topic
+pulsarTransferTopic: persistent://pulsar-25zwoe5bao3a/animeta/transfer-topic
+pulsarTransferTopicName: transfer-topic
+# 藏品开售前多久发送推送（秒）
+appointmentPushDuration: 600
+# 赠送藏品礼物限制时长（秒）
+giftDurationLimit: 1
+# 是否能请求区块链 true 表示可以
+canReqBlockChain: true
+# 是否苹果审核
+canSend: true
+# 微信企业id
+wxCorpId: ww93636083774172fa
+# 微信客服url
+wxCustomerSvcUrl: https://animeta-1317471393.cos.ap-beijing.myqcloud.com/images/qrcode.jpeg
+# 链配置地址
+avataConfPath: /Users/admin/go/cmart-service/server/app/config/config.yaml
+## 日志等级 0 debug 1 info 2 warn 3 error
+log:
+  path: ./log/app_server_%s.log
+  level: 0
+  showColor: true
+
+debug: true
+
+# 易宝支付
+yopPay:
+  mid: 10089403467
+  appId: app_10089403467
+  privateKey: ./config/yop_rsa_private_key.pem
+  publicKey:  ./config/yop_rsa_public_key.pem
+  walletNotifyUrl: https://app-api-qa.animeta.cn/api/v1/wallet/yop/notify
+  walletReturnUrl: https://h5-qa.animeta.cn/subPackages/home/payResult
+  payNotifyUrl: https://app-api-qa.animeta.cn/api/v1/pay/yop/pay/notify
+  payFrontUrl: https://h5-qa.animeta.cn/subPackages/home/payResultBySD?id=%s
+  cSNotifyUrl: https://app-api-qa.animeta.cn/api/v1/pay/yop/cs/notify
+
+
+sandePay:
+  mid: 68888TS120900
+  publicKey: ./config/public.pem
+  privateKey: ./config/private.pem
+  frontNotifyUrl: https://h5-qa.animeta.cn/subPackages/home/payResult
+  notifyUrl: https://app-api-qa.animeta.cn/api/v1/wallet/sande/notify
+  payNotifyUrl: https://app-api-qa.animeta.cn/api/v1/pay/sand/notify
+  payConsignmentNotifyUrl: https://app-api-qa.animeta.cn/api/v1/pay/sand/consignment/notify
+  payFrontUrl: https://h5-qa.animeta.cn/subPackages/home/payResultBySD?id=%s
+  payPublicKey: /data/app/config/pay_public.pem
+  aliNotifyUrL: https://app-api-qa.animeta.cn/api/v1/pay/sand/alipay/notify
+  aliReturnUrl: https://h5-qa.animeta.cn/subPackages/home/payResultBySD?id=%s
+  isProd: false
+
+huiFu:
+  host: https://hfpay.testpnr.com
+  merCustID: 6666000100049770
+  pfxFile: /usr/share/ca-certificate/certs/HF0704.pfx
+  pass: 123456
+  certFile: /usr/share/ca-certificate/certs/CFCA_ACS_TEST_OCA31.cer
+  openWalletNotify: https://app-api-qa.animeta.cn/api/v1/wallet/hf/notify
+  payFrontUrl: https://h5-qa.animeta.cn/subPackages/home/payResultBySD?id=%s
+  payNotify: https://app-api-qa.animeta.cn/api/v1/pay/hf/pay/notify
+

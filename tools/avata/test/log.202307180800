@@ -1,0 +1,8 @@
+2023-07-18T16:02:56+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai v2i3c05490d3j0z4T202L4A216k7M4M8
+2023-07-18T16:02:57+08:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"account":"0x2320BAD6c0b1807290F4f0bCCA989AAf09fDeb42","name":"","operation_id":""}}
+2023-07-18T16:02:57+08:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-07-18T16:21:20+08:00[36m [INFO] [0mhttps://stage.apis.avata.bianjie.ai
+2023-07-18T16:21:21+08:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"task_id":"","operation_id":""}}
+2023-07-18T16:21:21+08:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}
+2023-07-18T16:22:57+08:00[36m [INFO] [0m{"status":"200 OK","statusCode":200,"data":{"type":"","tx_hash":"0x3edb5d8096ff0350af18fd6296a0629f1292e1f66ab2202a1272f4958f1f9979","status":1,"class_id":"","nft_id":"","message":"","block_height":21000863,"timestamp":"2023-07-18 08:30:45 +0000 UTC","tag":{"key1":"","key2":"","key3":0},"nft":{"class_id":"0x894C7663B43821c906E65439cCEd113d60c796e8","id":0},"module":1,"operation":1}}
+2023-07-18T16:22:57+08:00[31m [ERRO] [0m{"err":null,"status":"200 OK","statusCode":200,"error":{"code":"","code_space":"","message":""}}

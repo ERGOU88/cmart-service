@@ -1,0 +1,542 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <title>数据库结构—ha666</title>
+  <style type="text/css">
+        body
+        {
+            font-size: 9pt;
+        }
+        .styledb
+        {
+            font-size: 14px;
+        }
+        .styletab
+        {
+            font-size: 14px;
+             padding-top:15px;             
+        }
+    </style>
+ </head>
+ <body>
+  <div style="text-align: center">
+   <div class="styledb">
+    数据库名：coupon
+   </div>
+   <div class="styletab">
+    表名：nft_coupon（转赠券/电子券表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">券ID</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>batch_id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">批次ID 关联nft_coupon主键id</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>batch_name</td>
+           <td>varchar</td>
+           <td>50</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">批次名称</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>coupon_name</td>
+           <td>varchar</td>
+           <td>64</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">转赠券/电子券标题</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>coupon_code</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">券码</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>coupon_reduction</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">券减免转赠时长/金额</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>icon</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">券icon</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>coupon_type</td>
+           <td>int</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 转赠券 1 电子券</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户id</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>received_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">领取时间</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>valid_start_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">使用开始时间 0 表示没有限制</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>circulation_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">藏品流转记录id 关联nft_circulation_record表</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>casting_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">铸造的藏品id</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>valid_end_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">使用结束时间 0 表示没有限制</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>used_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">使用时间</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>status</td>
+           <td>int</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0-未使用、1-已使用、2-已过期、3-冻结 、4-已强制失效</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>is_mutex</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否互斥 0 false 可以叠加使用 1 互斥 不可叠加使用</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_coupon_batch（转赠券/电子券批次模版表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">批次ID</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>batch_name</td>
+           <td>varchar</td>
+           <td>50</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">批次名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>coupon_name</td>
+           <td>varchar</td>
+           <td>64</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">转赠券/电子券标题</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>icon</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">图片</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>coupon_type</td>
+           <td>int</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 转赠券 1 电子券</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>coupon_reduction</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">券减免转赠时长/金额</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>quota</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">配额：发券数量</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>take_count</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">已领取的券数量</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>used_count</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">已使用的券数量</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>start_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">发放开始时间</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>end_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">发放结束时间 0表示没有限制</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>valid_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">时效:1相对时效（领取后N天有效） 2绝对时效（领取后XXX-XXX时间段有效）</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>valid_start_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">使用开始时间 0 表示没有限制</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>valid_end_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">使用结束时间 0 表示没有限制</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>valid_duration</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">自领取之日起有效时长 0 表示没有限制</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>is_mutex</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否互斥 0 false 可以叠加使用 1 互斥 不可叠加使用</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>status</td>
+           <td>int</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">1 生效 2强制失效（之前已领取的自动作废）</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+ </body>
+</html>

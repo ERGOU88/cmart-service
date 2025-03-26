@@ -1,0 +1,5921 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <title>数据库结构—ha666</title>
+  <style type="text/css">
+        body
+        {
+            font-size: 9pt;
+        }
+        .styledb
+        {
+            font-size: 14px;
+        }
+        .styletab
+        {
+            font-size: 14px;
+             padding-top:15px;             
+        }
+    </style>
+ </head>
+ <body>
+  <div style="text-align: center">
+   <div class="styledb">
+    数据库名：nft
+   </div>
+   <div class="styletab">
+    表名：app_version_control（app版本控制）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增ID</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>version_name</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">版本名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>version</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">版本号</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>version_code</td>
+           <td>int</td>
+           <td>8</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">版本code</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>size</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">包大小</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>is_force</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 不需要强更 1 需要强更</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">1 可用 -1 不可用</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>platform</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 android 1 ios</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>upgrade_url</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">更新包地址</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>describe</td>
+           <td>varchar</td>
+           <td>500</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">版本说明</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>byte_size</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">字节大小</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：apple_pay_transcation（苹果内购交易记录）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>order_id</td>
+           <td>varchar</td>
+           <td>50</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">订单号</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户id</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>transaction_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">交易号</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>transaction</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">交易密文</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">状态 0 未处理，1已处理</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：banner（banner配置表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>title</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">标题</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>cover</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">banner封面</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>explain</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">说明</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>jump_url</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">跳转地址</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>share_url</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">分享地址</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>type</td>
+           <td>int</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">1 首页banner</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>start_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">上架时间</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>end_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">下架时间</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>sortorder</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序权重</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0待上架 1上架 2 已过期</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>jump_type</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 h5  1 app内跳转主题详情 2 app内跳转商品详情</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>video_addr</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">视频地址</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>banner_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0图片 1视频</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：channel_info（渠道信息表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>name</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">渠道名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>channel_id</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">渠道ID</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>icon</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">图标</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">状态 1 正常</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>sort</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">渠道排序</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：collection_summary_record（藏品结果汇总表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>collection_name</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">藏品ID</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>user_id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">用户ID</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>mobile_num</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">手机号</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>opertion_unique_id</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">操作ID</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">状态   1：成功   0：失败</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">类型   1：空投</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：draw_lots_activity（抽签活动表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">抽签活动关联的物品id[藏品等]</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>title</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">标题</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>introduction</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">介绍</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>cover</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">封面图</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>begin_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">抽签活动开始时间</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>end_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">抽签活动结束时间</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>exec_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">执行抽签任务时间</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>publish_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">抽签结果公布时间</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>activity_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">活动类型 0. 抽签提前购</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>win_lottery_total</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">中签总数</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>entity_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">实体类型 0. 藏品</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">活动状态（0. 关闭 1. 正常 2. 完成抽签）</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除 0 未删除 1 已删除</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">修改时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：draw_result（抽签结果表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>activity_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">活动id 关联抽签活动表</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">中签用户id</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">抽签活动关联的物品id</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">状态（0. 有效 1. 无效）</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除 0 未删除 1 已删除</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>extra</td>
+           <td>mediumtext</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">拓展字段 可记录相关信息</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">修改时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：friend_assistance_record（好友助力表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>activity_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">活动id 关联抽签活动表</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>assistance_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">发起助力id 关联 发起助力记录表</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">抽签活动关联的物品id</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">发起助力的用户id</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>assist_user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">助力的用户id</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>begin_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">助力开始时间</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>end_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">助力结束时间</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">状态（0. 有效 1. 无效）</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除 0 未删除 1 已删除</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">修改时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：initiate_assistance_record（用户发起助力记录表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>activity_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">活动id 关联抽签活动表</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">抽签活动关联的物品id</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">发起助力的用户id</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>assistance_num</td>
+           <td>int</td>
+           <td>8</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>3</td>
+           <td align="left">可助力的人数 默认3</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>assistance_uri</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">助力页面uri</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>begin_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">助力开始时间</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>end_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">助力结束时间</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">助力状态（0. 关闭 1. 正常）</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除 0 未删除 1 已删除</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">修改时间</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>detail</td>
+           <td>mediumtext</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">发起助力的内容详情</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_circulation_record（藏品发行/流转记录表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">主键id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">转赠/发行方用户id</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>to_user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">被转赠方用户id</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td>0</td>
+           <td align="left">0 转赠成功 1 转赠失败</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>record_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">记录类型 0 发行 1 购买(发放) 2 系统赠送 3 空投 4 用户间转赠</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>transfer_hash</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">流转hash</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>casting_id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">对应铸造结果数据id</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>order_id</td>
+           <td>varchar</td>
+           <td>50</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户购买时的订单id</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>operator_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">管理后台操作类型 0 赠送 1 空投</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_collection（藏品表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>collection_name</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>collection_image</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品主图路径</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>background_image</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">背景图</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>collection_detail</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">藏品详情</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">藏品状态（0. 正常 1. 下架）</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>4</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除 0 未删除 1 已删除</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>tag_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">标签id</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>keywords</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">关键词</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>sortorder</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>y_min</td>
+           <td>int</td>
+           <td>8</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>-180</td>
+           <td align="left">y轴旋转下限</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>y_max</td>
+           <td>int</td>
+           <td>8</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>180</td>
+           <td align="left">y轴旋转上限</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>sale_num</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">销量</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>cur_price</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">商品价格（分）</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>market_price</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">划线价格（分）</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>is_recommend</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">推荐（0：不推荐；1：推荐）</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>has_cast</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已铸造 0 未铸造 1 铸造中 2 app已完成 3 已取消铸造 4 区块链已完成</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品id</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>is_top</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">置顶（0：不置顶；1：置顶；）</td>
+          </tr>
+          <tr>
+           <td>20</td>
+           <td>after_service</td>
+           <td>varchar</td>
+           <td>1000</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">售后服务</td>
+          </tr>
+          <tr>
+           <td>21</td>
+           <td>sale_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">发售时间</td>
+          </tr>
+          <tr>
+           <td>22</td>
+           <td>creator_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创作者id</td>
+          </tr>
+          <tr>
+           <td>23</td>
+           <td>creator_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创作者类型 0 平台 1 普通用户</td>
+          </tr>
+          <tr>
+           <td>24</td>
+           <td>series_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">藏品系列id</td>
+          </tr>
+          <tr>
+           <td>25</td>
+           <td>display3d</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">3D展示链接</td>
+          </tr>
+          <tr>
+           <td>26</td>
+           <td>collection_sort</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序权重 倒序</td>
+          </tr>
+          <tr>
+           <td>27</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>28</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">修改时间</td>
+          </tr>
+          <tr>
+           <td>29</td>
+           <td>media_url</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">3d模型/图片/视频/音频 地址</td>
+          </tr>
+          <tr>
+           <td>30</td>
+           <td>has_entity</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否有实物定制 1 有 0 没有</td>
+          </tr>
+          <tr>
+           <td>31</td>
+           <td>media_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 3d 1 图片 2 视频 3 音频</td>
+          </tr>
+          <tr>
+           <td>32</td>
+           <td>iap_product_id</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">对应苹果的商品id</td>
+          </tr>
+          <tr>
+           <td>33</td>
+           <td>params3d</td>
+           <td>varchar</td>
+           <td>1000</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">3D模型参数</td>
+          </tr>
+          <tr>
+           <td>34</td>
+           <td>buy_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 需要预约购买 1 无需预约</td>
+          </tr>
+          <tr>
+           <td>35</td>
+           <td>introduction</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">介绍</td>
+          </tr>
+          <tr>
+           <td>36</td>
+           <td>dynamic_img</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">动态图片</td>
+          </tr>
+          <tr>
+           <td>37</td>
+           <td>selling_point</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">卖点</td>
+          </tr>
+          <tr>
+           <td>38</td>
+           <td>begin_appointment_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">开始预约时间</td>
+          </tr>
+          <tr>
+           <td>39</td>
+           <td>end_appointment_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">结束预约时间</td>
+          </tr>
+          <tr>
+           <td>40</td>
+           <td>is_special</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否开启特殊售卖    0：关闭 </td>
+          </tr>
+          <tr>
+           <td>41</td>
+           <td>display_status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">后台设置客户端展示状态  0 未设置 1 发售中 2 即将发售 3 火热预约中 4 待预约 5 已售罄</td>
+          </tr>
+          <tr>
+           <td>42</td>
+           <td>advance_purchase_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">可提前购买的时间戳</td>
+          </tr>
+          <tr>
+           <td>43</td>
+           <td>has_activity</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否参与活动 0 未参与 1 参与</td>
+          </tr>
+          <tr>
+           <td>44</td>
+           <td>activity_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">活动id</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_collection_casting（藏品铸造信息表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">主键id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品id</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>item_no</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品唯一编号</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>item_hash</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品铸造后对应的hash</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>owner_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品所有者id</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>owner_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">所有者类型 0 普通用户 1 官方账号 2 发行商</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>receive_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">获取时间</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>order_num</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">藏品序号</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">状态 0 未使用 1 已使用 </td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_collection_series（藏品系列表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品系列id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>series_name</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品系列名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>background_image</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">背景图</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>series_cover</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品系列封面图</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>series_detail</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">藏品系列详情</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>series_images</td>
+           <td>varchar</td>
+           <td>1000</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品系列相册</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">藏品系列状态（0. 正常 1. 隐藏）</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>4</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>introduction</td>
+           <td>varchar</td>
+           <td>500</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">介绍</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>keywords</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">关键词</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>sortorder</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>is_recommend</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">推荐（0：不推荐；1：推荐）</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>is_top</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">置顶（0：不置顶；1：置顶；）</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>creator_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创作者id</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>creator_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创作者类型 0 平台 1 普通用户</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>series_sort</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序权重 倒序</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">修改时间</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>dynamic_img</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">动态图片</td>
+          </tr>
+          <tr>
+           <td>20</td>
+           <td>display_status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">后台设置客户端展示状态  0 未设置 1 发售中 2 即将发售 3 火热预约中 4 待预约 5 已售罄</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_collection_stock（藏品库存表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>stock</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">销售的库存数量</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>max_buy</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">限购 0 表示无限制</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>min_buy</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">起购数</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>purchased_num</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">已购买数量 [冻结库存]</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>total_stock</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">总库存</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>reserve_system</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">系统预留库存</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>reserve_sh</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">预留给上海博物馆 最低1份</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>system_frozen</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">系统冻结库存</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_collection_tag（藏品标签表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>tag_name</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">标签名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_creator（藏品创作者）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">创作者id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>creator_name</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">创作者名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>creator_avatar</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">创作者头像</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>creator_cover</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">创作者封面图</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>creator_detail</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">创作者详情</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>creator_images</td>
+           <td>varchar</td>
+           <td>1000</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">创作者相册</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">藏品状态（0. 正常 1. 隐藏）</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>4</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>introduction</td>
+           <td>varchar</td>
+           <td>500</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">介绍</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>keywords</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">关键词</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>sortorder</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>is_recommend</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">推荐（0：不推荐；1：推荐）</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>is_top</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">置顶（0：不置顶；1：置顶；）</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>creator_sort</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序权重 倒序</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">修改时间</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>hash_addr</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">区块链hash地址</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_order_product（用户订单藏品表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">自增主键</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>collection_name</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>collection_image</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品主图路径</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>background_image</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">背景图</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户id</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>collection_detail</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">藏品详情</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">状态（0. 正常 1 无效）</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>is_delete</td>
+           <td>tinyint</td>
+           <td>4</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否已经删除 0 未删除 1 已删除</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>tag_name</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">标签名称</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>order_id</td>
+           <td>varchar</td>
+           <td>50</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">订单编号</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>keywords</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">关键词</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>y_min</td>
+           <td>int</td>
+           <td>8</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">y轴旋转下限</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>y_max</td>
+           <td>int</td>
+           <td>8</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">y轴旋转上限</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>cur_price</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">商品价格（分）</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>market_price</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">划线价格（分）</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品id</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>after_service</td>
+           <td>varchar</td>
+           <td>1000</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">售后服务</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>sale_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">发售时间</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>creator_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创作者id</td>
+          </tr>
+          <tr>
+           <td>20</td>
+           <td>creator_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创作者类型 0 平台 1 普通用户</td>
+          </tr>
+          <tr>
+           <td>21</td>
+           <td>display3d</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">3D展示链接</td>
+          </tr>
+          <tr>
+           <td>22</td>
+           <td>collection_sort</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序权重 倒序</td>
+          </tr>
+          <tr>
+           <td>23</td>
+           <td>collection_create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">藏品创建时间</td>
+          </tr>
+          <tr>
+           <td>24</td>
+           <td>creator_name</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">创作者名称</td>
+          </tr>
+          <tr>
+           <td>25</td>
+           <td>creator_avatar</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">创作者头像</td>
+          </tr>
+          <tr>
+           <td>26</td>
+           <td>series_name</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品系列名称</td>
+          </tr>
+          <tr>
+           <td>27</td>
+           <td>item_hash</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品对应的区块链hash</td>
+          </tr>
+          <tr>
+           <td>28</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>29</td>
+           <td>media_url</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">3d模型/图片/视频/音频 地址</td>
+          </tr>
+          <tr>
+           <td>30</td>
+           <td>transfer_hash</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品交易hash</td>
+          </tr>
+          <tr>
+           <td>31</td>
+           <td>order_num</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">藏品序号</td>
+          </tr>
+          <tr>
+           <td>32</td>
+           <td>stock</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">销售总量</td>
+          </tr>
+          <tr>
+           <td>33</td>
+           <td>item_no</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品唯一编码</td>
+          </tr>
+          <tr>
+           <td>34</td>
+           <td>casting_id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">对应铸造结果数据id</td>
+          </tr>
+          <tr>
+           <td>35</td>
+           <td>media_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 3d 1 图片 2 视频 3 音频</td>
+          </tr>
+          <tr>
+           <td>36</td>
+           <td>iap_product_id</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">苹果商品id</td>
+          </tr>
+          <tr>
+           <td>37</td>
+           <td>mobile</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">下单手机号</td>
+          </tr>
+          <tr>
+           <td>38</td>
+           <td>client_ip</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">下单ip</td>
+          </tr>
+          <tr>
+           <td>39</td>
+           <td>gift_duration_limit</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">赠送时长限制</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_orders（订单表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>order_id</td>
+           <td>varchar</td>
+           <td>50</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">订单编号</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>extra</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">记录订单相关扩展数据</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>order_type_name</td>
+           <td>varchar</td>
+           <td>50</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">订单类型名称</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>transaction</td>
+           <td>varchar</td>
+           <td>100</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">第三方订单号</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>pay_status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">支付状态 0 待付款 1 已超时/已取消 2 已付款 3 苹果已上传票据 待校验    4：已退款</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>pay_channel_id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">关联支付渠道id 1 支付宝 2 微信  3 苹果支付</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">买家uid</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>product_amount</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">商品总金额 (分) </td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>order_amount</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">订单合计金额 (分)</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>discount_amount</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">订单优惠金额 (分)</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>pay_amount</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">应付金额</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>pay_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">订单支付时间</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>finish_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">订单完成时间</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>close_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">订单关闭时间</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>is_delete</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">是否删除 0 未删 1 已删</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>channel_id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">购买渠道，1001 android ; 1002 ios 1003 小程序 1004 h5</td>
+          </tr>
+          <tr>
+           <td>20</td>
+           <td>count</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">购买数量</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_payment_channel（）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>int</td>
+           <td>10</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>title</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>icon</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">icon</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>background</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>4</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">状态 0 可用，1禁用</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>sort</td>
+           <td>tinyint</td>
+           <td>4</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">排序</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>desc</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>rate</td>
+           <td>int</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>app_id</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>app_key</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>app_secret</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>public_key</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>private_key</td>
+           <td>text</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>identifier</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">支付渠道标识</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：nft_user_appointment_record（用户预约藏品记录）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">主键id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户id</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>item_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">藏品id</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>platform</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">1->H5 2->ANDROID 3->IOS</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：system_log（系统记录）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>sys_id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">系统账号ID</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>sys_user</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">用户昵称</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>sys_role</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">用户角色</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>source</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">来源   1:空投    2.再次空投</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>log_type</td>
+           <td>varchar</td>
+           <td>200</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">记录类型     1：添加   2：修改   3：删除</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>log_cont</td>
+           <td>mediumtext</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">操作内容</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>log_text</td>
+           <td>mediumtext</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">备注</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>opertion_unique_id</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">操作ID</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：system_menu（菜单配置表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>menu_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">菜单id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>menu_name</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">菜单名称 例如 Role</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>title</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">抬头 例 角色管理</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>icon</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">图标</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>path</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">访问路径</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>action</td>
+           <td>varchar</td>
+           <td>16</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">请求方式: POST/GET/DELETE等</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>parent_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">父级id</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>sort</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">排序权重</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>create_by</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建者id</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>update_by</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新者id</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>create_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>update_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：system_message（系统消息）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">系统通知ID</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>send_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">发送者ID（后台用户）</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>receive_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">接收者id</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>cover</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">消息封面</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>send_default</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">1时发送所有用户，0时则不采用</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>system_topic</td>
+           <td>mediumtext</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">通知标题</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>system_content</td>
+           <td>mediumtext</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">通知内容</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>send_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">发送时间</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>expire_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">过期时间</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>send_type</td>
+           <td>int</td>
+           <td>6</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0.默认为系统通知 </td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>extra</td>
+           <td>varchar</td>
+           <td>1024</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td> </td>
+           <td align="left">附件内容 例如：奖励</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 未读 1 已读  默认未读</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>android_task_id</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">友盟任务id[android端]</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>ios_task_id</td>
+           <td>varchar</td>
+           <td>256</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">友盟任务id[ios端]</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>send_platform</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 所有 1 android 2 ios</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>send_status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 已发送 1 未发送 2 已撤回 3 已删除</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>jump_type</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 无需跳转  1 app内跳转主题详情 2 app内跳转商品详情 3 app内跳转发售日历 4 h5</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>jump_param</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">跳转参数/h5地址</td>
+          </tr>
+          <tr>
+           <td>20</td>
+           <td>has_timed</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 未设置定时消息 1 设置为定时消息</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：system_role（管理后台角色配置）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>role_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">角色id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>role_name</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">角色名称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0正常 1禁用</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>role_key</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">角色标示</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>role_sort</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">权限排序</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>create_by</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建者id</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>update_by</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新者id</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>remark</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">备注</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>created_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>updated_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：system_role_menu（角色可查看的菜单配置表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>role_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">角色id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>menu_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">菜单id</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>role_name</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">角色名称</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>create_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>update_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：system_user（管理员）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>user_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">管理员id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>nick_name</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">昵称/姓名</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>phone</td>
+           <td>varchar</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">手机号</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>role_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">角色id</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>salt</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">盐</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>avatar</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">头像</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>sex</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">性别</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>email</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">邮箱</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>dept_id</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">部门id 预留</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>username</td>
+           <td>varchar</td>
+           <td>64</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">账号</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>password</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">密码</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>create_by</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建者id</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>update_by</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新者id</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>remark</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">备注</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>1</td>
+           <td align="left">1 正常 -1 封禁</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>create_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>update_at</td>
+           <td>timestamp</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left"></td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>account_type</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 域账号 1 自定义账号</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：user（用户表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">主键id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>nick_name</td>
+           <td>varchar</td>
+           <td>45</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">昵称</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>mobile_num</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">手机号码</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>password</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户密码</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户id</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>avatar</td>
+           <td>varchar</td>
+           <td>300</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">头像</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td>1</td>
+           <td align="left">1 正常 -1 封禁</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>has_real_auth</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td>0</td>
+           <td align="left">是否已实名认证 0 未实名认证 1 已实名认证</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>last_login_time</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">最后登录时间</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>signature</td>
+           <td>varchar</td>
+           <td>200</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">签名</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>device_type</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">当前设备登录类型 0 android 1 iOS 2 小程序 3 web</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>channel_id</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">渠道id</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>background_img</td>
+           <td>varchar</td>
+           <td>255</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">背景图</td>
+          </tr>
+          <tr>
+           <td>14</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>15</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>16</td>
+           <td>user_type</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">用户类型 0 手机号 1 微信 2 QQ 3 微博</td>
+          </tr>
+          <tr>
+           <td>17</td>
+           <td>reg_ip</td>
+           <td>varchar</td>
+           <td>30</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td> </td>
+           <td align="left">注册ip</td>
+          </tr>
+          <tr>
+           <td>18</td>
+           <td>device_token</td>
+           <td>varchar</td>
+           <td>100</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">设备token</td>
+          </tr>
+          <tr>
+           <td>19</td>
+           <td>account_type</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">账号类型 0 普通用户 1 官方账号 2 发行商</td>
+          </tr>
+          <tr>
+           <td>20</td>
+           <td>user_hash</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户对应的区块链hash</td>
+          </tr>
+          <tr>
+           <td>21</td>
+           <td>cancel_status</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">账号注销状态 0 未注销 1 注销中 2 已注销</td>
+          </tr>
+          <tr>
+           <td>22</td>
+           <td>cancel_tm</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">注销时间</td>
+          </tr>
+          <tr>
+           <td>23</td>
+           <td>user_secret</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户用于请求区块链密钥</td>
+          </tr>
+          <tr>
+           <td>24</td>
+           <td>reg_device_type</td>
+           <td>tinyint</td>
+           <td>2</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>是</td>
+           <td></td>
+           <td align="left">注册时设备来源 0 android 1 iOS 2 小程序 3 web</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：user_activity_record（用户活跃记录表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">主键id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户id</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>activity_type</td>
+           <td>int</td>
+           <td>6</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">用户活跃类型</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>client_ip</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户ip</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>uri</td>
+           <td>varchar</td>
+           <td>512</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">接口路由</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="styletab">
+    表名：user_real_auth（用户实名认证表）
+   </div>
+   <div align="left"></div>
+   <div>
+    <table border="0" cellpadding="5" cellspacing="0" width="90%">
+     <tbody>
+      <tr>
+       <td bgcolor="#F5F9FF">
+        <table cellspacing="0" cellpadding="5" border="1" width="100%" bordercolorlight="#4F7FC9" bordercolordark="#D3D8E0">
+         <tbody>
+          <tr bgcolor="#E3EFFF">
+           <td>序号</td>
+           <td>列名</td>
+           <td>数据类型</td>
+           <td>长度</td>
+           <td>小数位</td>
+           <td>是否主键</td>
+           <td>是否自增</td>
+           <td>允许空</td>
+           <td>默认值</td>
+           <td>说明</td>
+          </tr>
+          <tr>
+           <td>1</td>
+           <td>id</td>
+           <td>bigint</td>
+           <td>20</td>
+           <td></td>
+           <td>是</td>
+           <td>是</td>
+           <td></td>
+           <td></td>
+           <td align="left">主键id</td>
+          </tr>
+          <tr>
+           <td>2</td>
+           <td>real_name</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户真实姓名</td>
+          </tr>
+          <tr>
+           <td>3</td>
+           <td>user_id</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">用户id</td>
+          </tr>
+          <tr>
+           <td>4</td>
+           <td>id_card</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">身份证号</td>
+          </tr>
+          <tr>
+           <td>5</td>
+           <td>province</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">省份</td>
+          </tr>
+          <tr>
+           <td>6</td>
+           <td>city</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">城市</td>
+          </tr>
+          <tr>
+           <td>7</td>
+           <td>district</td>
+           <td>varchar</td>
+           <td>60</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">县</td>
+          </tr>
+          <tr>
+           <td>8</td>
+           <td>area</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">完整地址</td>
+          </tr>
+          <tr>
+           <td>9</td>
+           <td>sex</td>
+           <td>varchar</td>
+           <td>10</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">性别</td>
+          </tr>
+          <tr>
+           <td>10</td>
+           <td>birthday</td>
+           <td>varchar</td>
+           <td>128</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td align="left">出生日期</td>
+          </tr>
+          <tr>
+           <td>11</td>
+           <td>status</td>
+           <td>tinyint</td>
+           <td>1</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">0 有效 1 作废</td>
+          </tr>
+          <tr>
+           <td>12</td>
+           <td>create_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">创建时间</td>
+          </tr>
+          <tr>
+           <td>13</td>
+           <td>update_at</td>
+           <td>int</td>
+           <td>11</td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td></td>
+           <td>0</td>
+           <td align="left">更新时间</td>
+          </tr>
+         </tbody>
+        </table></td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+ </body>
+</html>
